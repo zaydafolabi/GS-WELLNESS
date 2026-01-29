@@ -1,0 +1,2892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GS WELLNESS</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&display=swap">
+    <style>
+        :root {
+            --default-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+                "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+                "Source Han Sans CN", sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #f9fcf2;
+            font-family: 'Urbanist', sans-serif;
+            width: 100%;
+            margin: 0 auto;
+            position: relative;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .main-container {
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        /* IMPROVED: Header Styles */
+        .header {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            position: relative;
+            width: 100%;
+            margin: 0;
+            z-index: 1000;
+        }
+
+        /* IMPROVED: Sticky Navigation */
+        .navbar {
+            background: #1a3129;
+            border-top: 1px solid #edf8d2;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            gap: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        @media (min-width: 992px) {
+            .navbar {
+                flex-direction: row;
+                padding: 20px 162px;
+            }
+        }
+
+        /* IMPROVED: Navigation Links */
+        .text-button, .text-button-4, .text-button-5, .text-button-6, .text-button-7, .text-button-8 {
+            color: #f9fcf2;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .text-button {
+            color: #caea7a;
+        }
+
+        .text-button:hover, .text-button-4:hover, .text-button-5:hover, 
+        .text-button-6:hover, .text-button-7:hover, .text-button-8:hover {
+            color: #caea7a;
+            background: rgba(202, 234, 122, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* IMPROVED: Buttons with hover effects */
+        .button, .button-11, .button-13, .buy-now-btn {
+            background: #caea7a;
+            border-radius: 8px;
+            padding: 12px 20px;
+            width: 137px;
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            justify-content: center;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-family: 'Urbanist', sans-serif;
+            font-weight: 600;
+        }
+
+        .button:hover, .button-11:hover, .button-13:hover, .buy-now-btn:hover {
+            background: #b8d967;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(202, 234, 122, 0.3);
+        }
+
+        .button-13 {
+            background: #f6fbe9;
+            border: 1px solid #e4f4bc;
+        }
+
+        .button-13:hover {
+            background: #e4f4bc;
+            border-color: #caea7a;
+        }
+
+        /* IMPROVED: Hero Section */
+        .hero-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            position: relative;
+            width: 100%;
+            margin: 0;
+            padding: 80px 20px;
+            z-index: 53;
+            background: linear-gradient(135deg, #f9fcf2 0%, #e4f4bc 100%);
+            overflow: hidden;
+        }
+
+        @media (min-width: 1200px) {
+            .hero-section {
+                flex-direction: row;
+                gap: 50px;
+                padding: 120px 40px 120px 0;
+                align-items: center;
+                min-height: 80vh;
+            }
+        }
+
+        /* IMPROVED: Hero Image */
+        .image {
+            width: 100%;
+            height: 300px;
+            background: rgba(220, 241, 166, 0.2) url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/77qweu963X.png) no-repeat center;
+            background-size: cover;
+            z-index: 54;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(26, 49, 41, 0.2);
+            transition: transform 0.5s ease;
+        }
+
+        .image:hover {
+            transform: scale(1.02);
+        }
+
+        /* IMPROVED: Product Cards */
+        .product-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            max-width: 400px;
+            gap: 20px;
+            position: relative;
+            padding: 25px;
+            background: #f6fbe9;
+            border: 1px solid #edf8d2;
+            z-index: auto;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            border-color: #caea7a;
+        }
+
+        .product-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .product-card:hover .product-image {
+            transform: scale(1.05);
+        }
+
+        /* IMPROVED: Loading Animation */
+        .loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #1a3129;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid rgba(202, 234, 122, 0.3);
+            border-top: 5px solid #caea7a;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* IMPROVED: Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #caea7a;
+            color: #262626;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(202, 234, 122, 0.3);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .back-to-top:hover {
+            background: #b8d967;
+            transform: translateY(-5px);
+        }
+
+        /* IMPROVED: Form Validation Styles */
+        .form-control:focus {
+            border-color: #caea7a;
+            box-shadow: 0 0 0 0.25rem rgba(202, 234, 122, 0.25);
+        }
+
+        .form-control.is-invalid {
+            border-color: #dc3545;
+        }
+
+        .form-control.is-valid {
+            border-color: #198754;
+        }
+
+        /* IMPROVED: Toast Notifications */
+        .toast-container {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 9999;
+        }
+
+        .toast {
+            background: #1a3129;
+            color: white;
+            border-radius: 8px;
+            padding: 15px 20px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            animation: slideIn 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        /* IMPROVED: Tooltips */
+        [data-tooltip] {
+            position: relative;
+            cursor: pointer;
+        }
+
+        [data-tooltip]:before {
+            content: attr(data-tooltip);
+            position: absolute;
+            bottom: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1a3129;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        [data-tooltip]:hover:before {
+            opacity: 1;
+            visibility: visible;
+            bottom: calc(100% + 5px);
+        }
+
+        /* IMPROVED: Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        /* IMPROVED: Focus styles for accessibility */
+        a:focus, button:focus, input:focus, textarea:focus {
+            outline: 2px solid #caea7a;
+            outline-offset: 2px;
+        }
+
+        /* IMPROVED: Print Styles */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            
+            body {
+                background: white !important;
+                color: black !important;
+            }
+            
+            a {
+                color: black !important;
+                text-decoration: underline !important;
+            }
+        }
+
+        /* Your existing CSS continues here - I'll maintain all your original styles */
+        /* Only adding improvements, not changing your design */
+
+        /* Mobile Menu Toggle */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: #caea7a;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 991px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .buttons-container {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: #1a3129;
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            }
+            
+            .buttons-container.show {
+                display: flex;
+            }
+        }
+
+        /* Enhanced Features Cards */
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Enhanced Blog Cards */
+        .card-45:hover, .card-56:hover, .card-69:hover, .card-7b:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Your original CSS continues below... */
+        /* I'm keeping ALL your original styles and just adding improvements */
+        
+        .top-banner {
+            align-self: stretch;
+            gap: 10px;
+            position: relative;
+            padding: 14px 20px;
+            background: #1a3129;
+            border-top: 1px solid #234237;
+            z-index: 30;
+            width: 100%;
+        }
+
+        @media (min-width: 1200px) {
+            .top-banner {
+                padding: 14px 162px;
+            }
+        }
+
+        .top-banner .container {
+            background: #234237;
+            border: 1px solid #2b5345;
+            border-radius: 6px;
+            position: relative;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .abstract-design {
+            display: none;
+        }
+
+        @media (min-width: 1400px) {
+            .abstract-design {
+                display: block;
+                position: absolute;
+                width: 194.175px;
+                height: 100px;
+                top: 50%;
+                left: 39px;
+                background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/6KfYgnv9rb.png) no-repeat center;
+                background-size: cover;
+                transform: translateY(-50%);
+            }
+            
+            .abstract-design-2 {
+                display: block;
+                position: absolute;
+                width: 194.175px;
+                height: 100px;
+                top: 50%;
+                right: 38.825px;
+                background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/KvPEQSq5Be.png) no-repeat center;
+                background-size: cover;
+                transform: translateY(-50%);
+            }
+        }
+
+        .sub-container {
+            width: auto;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon {
+            width: 24px;
+            height: 24px;
+        }
+
+        .cricket-ball-fill {
+            width: 20.491px;
+            height: 20.501px;
+            margin: 1.714px 0 0 1.714px;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/qB7kE5T9tz.png) no-repeat center;
+            background-size: 100% 100%;
+        }
+
+        .text {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 21.6px;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .text {
+                font-size: 18px;
+            }
+        }
+
+        .icon-1 {
+            display: none;
+        }
+
+        @media (min-width: 1400px) {
+            .icon-1 {
+                display: block;
+                width: 24px;
+                height: 24px;
+                background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/UChz5tr1yN.png) no-repeat center;
+                background-size: cover;
+            }
+        }
+
+        .logo {
+            width: 150px;
+            height: 35px;
+            position: relative;
+        }
+
+        @media (min-width: 768px) {
+            .logo {
+                width: 194.625px;
+                height: 45px;
+            }
+        }
+
+        .frame {
+            position: absolute;
+            width: 23.12%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/GrPSqs98mN.png) no-repeat center;
+            background-size: 100% 100%;
+        }
+
+        .gs-wellness {
+            position: absolute;
+            height: 60%;
+            top: 19.17%;
+            left: 32.98%;
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .gs-wellness {
+                font-size: 18px;
+            }
+        }
+
+        .container-3 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 20px;
+            width: 100%;
+        }
+
+        @media (min-width: 992px) {
+            .container-3 {
+                flex-direction: row;
+                width: auto;
+                gap: 40px;
+            }
+        }
+
+        .buttons-container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            .buttons-container {
+                width: auto;
+                gap: 26px;
+            }
+        }
+
+        .text-9 {
+            color: #262626;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+            text-decoration: none;
+        }
+
+        @media (min-width: 768px) {
+            .text-9 {
+                font-size: 18px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .image {
+                height: 400px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .image {
+                width: 50%;
+                height: 600px;
+                border-radius: 0 0 50px 0;
+            }
+        }
+
+        .container-a {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            position: relative;
+            width: 100%;
+            z-index: 55;
+            text-align: center;
+        }
+
+        @media (min-width: 1200px) {
+            .container-a {
+                align-items: flex-start;
+                text-align: left;
+                width: 50%;
+                padding-left: 40px;
+            }
+        }
+
+        .sub-container-b {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            position: relative;
+            width: 100%;
+            z-index: 56;
+        }
+
+        @media (min-width: 1200px) {
+            .sub-container-b {
+                align-items: flex-start;
+            }
+        }
+
+        .container-c {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            position: relative;
+            width: 100%;
+            z-index: 57;
+        }
+
+        @media (min-width: 1200px) {
+            .container-c {
+                align-items: flex-start;
+            }
+        }
+
+        .sub-container-d {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+            position: relative;
+            width: 100%;
+            z-index: 58;
+        }
+
+        @media (min-width: 1200px) {
+            .sub-container-d {
+                align-items: flex-start;
+            }
+        }
+
+        .container-e {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            position: relative;
+            padding: 10px 0;
+            border-top: 3px solid #caea7a;
+            z-index: 59;
+            justify-content: center;
+        }
+
+        @media (min-width: 1200px) {
+            .container-e {
+                justify-content: flex-start;
+            }
+        }
+
+        .heading {
+            color: #1a3129;
+            font-size: 24px;
+            font-weight: 600;
+            line-height: 33.6px;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .heading {
+                font-size: 28px;
+            }
+        }
+
+        .heading-f {
+            width: 100%;
+            color: #1a3129;
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 0;
+        }
+
+        @media (min-width: 768px) {
+            .heading-f {
+                font-size: 48px;
+                line-height: 1.1;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .heading-f {
+                font-size: 58px;
+                line-height: 69.6px;
+                height: auto;
+            }
+        }
+
+        .paragraph {
+            width: 100%;
+            color: #333333;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        @media (min-width: 768px) {
+            .paragraph {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .buttons-container-10 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            position: relative;
+            width: 100%;
+            z-index: 63;
+        }
+
+        @media (min-width: 768px) {
+            .buttons-container-10 {
+                flex-direction: row;
+                align-items: flex-start;
+                width: auto;
+                gap: 20px;
+            }
+        }
+
+        .text-12, .text-14 {
+            color: #262626;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .text-12, .text-14 {
+                font-size: 18px;
+            }
+        }
+
+        .sub-container-15 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            position: relative;
+            width: 100%;
+            z-index: 68;
+        }
+
+        @media (min-width: 768px) {
+            .sub-container-15 {
+                flex-direction: row;
+                align-items: center;
+                gap: 8px;
+            }
+        }
+
+        .container-16 {
+            display: none;
+        }
+
+        @media (min-width: 768px) {
+            .container-16 {
+                display: flex;
+                align-items: center;
+                gap: -20px;
+                position: relative;
+                width: 130px;
+                height: 66px;
+                padding: 8px 10px;
+                background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/dDBu4FYvC4.png) no-repeat center;
+                background-size: cover;
+                border-radius: 58px;
+            }
+        }
+
+        .text-17 {
+            width: 100%;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 30px;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .text-17 {
+                width: auto;
+                text-align: left;
+                font-size: 20px;
+            }
+        }
+
+        .plus {
+            color: #458671;
+            font-weight: 700;
+        }
+
+        .nbsp {
+            color: #333333;
+        }
+
+        .happy-customers {
+            color: #234237;
+        }
+
+        /* Features Section */
+        .features-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 60px;
+            position: relative;
+            width: 100%;
+            margin: 80px auto 0;
+            padding: 0 20px;
+            z-index: 71;
+        }
+
+        @media (min-width: 768px) {
+            .features-section {
+                gap: 80px;
+                margin: 100px auto 0;
+                padding: 0 40px;
+            }
+        }
+
+        .text-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 10px;
+            position: relative;
+            z-index: 72;
+        }
+
+        .heading-18 {
+            width: 100%;
+            color: #262626;
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1.2;
+            text-align: center;
+            margin: 0;
+            z-index: 73;
+        }
+
+        @media (min-width: 768px) {
+            .heading-18 {
+                font-size: 48px;
+                line-height: 72px;
+            }
+        }
+
+        .paragraph-19 {
+            width: 100%;
+            color: #333333;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            text-align: center;
+            z-index: 74;
+        }
+
+        @media (min-width: 768px) {
+            .paragraph-19 {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .container-1a {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 30px;
+            position: relative;
+            z-index: 75;
+        }
+
+        .sub-container-1b, .sub-container-26, .sub-container-33 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 30px;
+            position: relative;
+            z-index: auto;
+        }
+
+        @media (min-width: 992px) {
+            .sub-container-1b, .sub-container-26, .sub-container-33 {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+        }
+
+        .card, .card-20, .card-27, .card-2d, .card-34, .card-3a {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            width: 100%;
+            gap: 24px;
+            position: relative;
+            padding: 30px;
+            background: #f6fbe9;
+            border: 1px solid #e4f4bc;
+            z-index: auto;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        @media (min-width: 768px) {
+            .card, .card-20, .card-27, .card-2d, .card-34, .card-3a {
+                padding: 40px 50px;
+            }
+        }
+
+        .container-1c, .container-21, .container-28, .container-2e, .container-35, .container-3b {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 14px;
+            position: relative;
+            z-index: auto;
+        }
+
+        @media (min-width: 768px) {
+            .container-1c, .container-21, .container-28, .container-2e, .container-35, .container-3b {
+                flex-direction: row;
+                align-items: center;
+            }
+        }
+
+        .icon-container, .icon-container-22, .icon-container-29, .icon-container-2f, .icon-container-36, .icon-container-3c {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            position: relative;
+            width: 68px;
+            padding: 14px;
+            background: #caea7a;
+            z-index: auto;
+            border-radius: 8px;
+        }
+
+        .icon-1d, .icon-23, .icon-2a, .icon-30, .icon-37, .icon-3d {
+            width: 40px;
+            height: 40px;
+        }
+
+        .camera-macro {
+            width: 38.759px;
+            height: 36.311px;
+            margin: 1.429px 0 0 0;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/L8KVKdAPYf.png) no-repeat center;
+            background-size: 100% 100%;
+        }
+
+        .graduationcap-fill {
+            width: 35.656px;
+            height: 38.5px;
+            margin: -1.429px 0 0 2.857px;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/ukvyeBiHWy.png) no-repeat center;
+            background-size: 100% 100%;
+        }
+
+        .fork-knife {
+            width: 22.998px;
+            height: 41.3px;
+            margin: 0 0 0 8.571px;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/ag0aD0fAxG.png) no-repeat center;
+            background-size: 100% 100%;
+        }
+
+        .wallet-pass-fill {
+            width: 28.158px;
+            height: 35.91px;
+            margin: 1.429px 0 0 5.714px;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/2CVVCsUso1.png) no-repeat center;
+            background-size: 100% 100%;
+        }
+
+        .dumbbell-fill {
+            width: 37.485px;
+            height: 21.943px;
+            margin: 8.571px 0 0 1.429px;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/Z7vOWxnwo4.png) no-repeat center;
+            background-size: 100% 100%;
+        }
+
+        .backpack-fill {
+            width: 27.54px;
+            height: 43.711px;
+            margin: -1.429px 0 0 5.714px;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/kNJfNMfchw.png) no-repeat center;
+            background-size: 100% 100%;
+        }
+
+        .heading-1e, .heading-24, .heading-2b, .heading-31, .heading-38, .heading-3e {
+            color: #262626;
+            font-size: 20px;
+            font-weight: 600;
+            line-height: 1.3;
+            text-align: center;
+            width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            .heading-1e, .heading-24, .heading-2b, .heading-31, .heading-38, .heading-3e {
+                font-size: 24px;
+                line-height: 36px;
+                text-align: left;
+            }
+        }
+
+        .paragraph-1f, .paragraph-25, .paragraph-2c, .paragraph-32, .paragraph-39, .paragraph-3f {
+            width: 100%;
+            color: #333333;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .paragraph-1f, .paragraph-25, .paragraph-2c, .paragraph-32, .paragraph-39, .paragraph-3f {
+                font-size: 18px;
+                line-height: 27px;
+                text-align: left;
+            }
+        }
+
+        /* Blogs Section */
+        .blogs-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 60px;
+            position: relative;
+            width: 100%;
+            margin: 80px auto 0;
+            padding: 0 20px;
+            z-index: 121;
+        }
+
+        @media (min-width: 768px) {
+            .blogs-section {
+                gap: 80px;
+                margin: 100px auto 0;
+                padding: 0 40px;
+            }
+        }
+
+        .text-container-40 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 10px;
+            position: relative;
+            z-index: 122;
+        }
+
+        .heading-41 {
+            width: 100%;
+            color: #262626;
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1.2;
+            text-align: center;
+            margin: 0;
+            z-index: 123;
+        }
+
+        @media (min-width: 768px) {
+            .heading-41 {
+                font-size: 48px;
+                line-height: 72px;
+            }
+        }
+
+        .paragraph-42 {
+            width: 100%;
+            color: #333333;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .paragraph-42 {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .container-43 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 30px;
+            position: relative;
+            z-index: 125;
+        }
+
+        @media (min-width: 992px) {
+            .container-43 {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+        }
+
+        .sub-container-44, .sub-container-68 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 30px;
+            position: relative;
+            z-index: auto;
+        }
+
+        .card-45, .card-56, .card-69, .card-7b {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 30px;
+            position: relative;
+            padding: 30px;
+            background: #f6fbe9;
+            border: 1px solid #edf8d2;
+            z-index: auto;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        @media (min-width: 768px) {
+            .card-45, .card-56, .card-69, .card-7b {
+                padding: 40px;
+                gap: 40px;
+            }
+        }
+
+        .image-46, .image-57, .image-6a, .image-7c {
+            width: 100%;
+            height: 250px;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        @media (min-width: 768px) {
+            .image-46, .image-57, .image-6a, .image-7c {
+                height: 300px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .image-46, .image-57, .image-6a, .image-7c {
+                height: 350px;
+            }
+        }
+
+        .image-46 {
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/bAwaU0vTDd.png) no-repeat center;
+            background-size: cover;
+        }
+
+        .image-57 {
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/TzyPNQCjyh.png) no-repeat center;
+            background-size: cover;
+        }
+
+        .image-6a {
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/7yYOrtUmeV.png) no-repeat center;
+            background-size: cover;
+        }
+
+        .image-7c {
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/XnZBD4pu37.png) no-repeat center;
+            background-size: cover;
+        }
+
+        .container-47, .container-58, .container-6b, .container-7d {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 20px;
+            position: relative;
+            z-index: auto;
+        }
+
+        @media (min-width: 768px) {
+            .container-47, .container-58, .container-6b, .container-7d {
+                gap: 30px;
+            }
+        }
+
+        .text-container-48, .text-container-59, .text-container-6c, .text-container-7e {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 4px;
+            position: relative;
+            z-index: auto;
+            text-align: center;
+        }
+
+        .text-49, .text-5a, .text-6d, .text-7f {
+            width: 100%;
+            color: #333333;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            white-space: nowrap;
+            z-index: auto;
+        }
+
+        @media (min-width: 768px) {
+            .text-49, .text-5a, .text-6d, .text-7f {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .heading-4a, .heading-5b, .heading-6e, .heading-80 {
+            width: 100%;
+            color: #262626;
+            font-size: 20px;
+            font-weight: 600;
+            line-height: 1.3;
+            white-space: normal;
+            z-index: auto;
+        }
+
+        @media (min-width: 768px) {
+            .heading-4a, .heading-5b, .heading-6e, .heading-80 {
+                font-size: 26px;
+                line-height: 39px;
+            }
+        }
+
+        .paragraph-4b, .paragraph-5c, .paragraph-6f, .paragraph-81 {
+            width: 100%;
+            color: #4c4c4c;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .paragraph-4b, .paragraph-5c, .paragraph-6f, .paragraph-81 {
+                font-size: 18px;
+                line-height: 27px;
+                text-align: left;
+            }
+        }
+
+        /* Testimonials Section */
+        .testimonials-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 60px;
+            position: relative;
+            width: 100%;
+            margin: 80px auto 0;
+            padding: 0 20px;
+            z-index: 200;
+        }
+
+        @media (min-width: 768px) {
+            .testimonials-section {
+                gap: 80px;
+                margin: 100px auto 0;
+                padding: 0 40px;
+            }
+        }
+
+        .text-container-8d {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 10px;
+            position: relative;
+            z-index: 201;
+        }
+
+        .our-testimonials {
+            width: 100%;
+            color: #262626;
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1.2;
+            text-align: center;
+            margin: 0;
+            z-index: 202;
+        }
+
+        @media (min-width: 768px) {
+            .our-testimonials {
+                font-size: 48px;
+                line-height: 72px;
+            }
+        }
+
+        .paragraph-8e {
+            width: 100%;
+            color: #333333;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            text-align: center;
+            z-index: 203;
+        }
+
+        @media (min-width: 768px) {
+            .paragraph-8e {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .container-8f {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 40px;
+            position: relative;
+            z-index: 204;
+        }
+
+        @media (min-width: 768px) {
+            .container-8f {
+                gap: 50px;
+            }
+        }
+
+        .items-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 20px;
+            position: relative;
+            z-index: 205;
+        }
+
+        @media (min-width: 992px) {
+            .items-container {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+        }
+
+        .card-90, .card-97, .card-9f {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            position: relative;
+            background: #f9fcf2;
+            border: 1px solid #edf8d2;
+            z-index: auto;
+            overflow: hidden;
+            border-radius: 12px;
+            padding: 30px;
+            transition: all 0.3s ease;
+        }
+
+        @media (min-width: 768px) {
+            .card-90, .card-97, .card-9f {
+                padding: 40px;
+            }
+        }
+
+        /* PRODUCT SHOWCASE SECTION */
+        .products-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 60px;
+            position: relative;
+            width: 100%;
+            margin: 80px auto 0;
+            padding: 0 20px;
+            z-index: 241;
+        }
+
+        @media (min-width: 768px) {
+            .products-section {
+                gap: 80px;
+                margin: 100px auto 0;
+                padding: 0 40px;
+            }
+        }
+
+        .products-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 10px;
+            position: relative;
+            z-index: 242;
+            text-align: center;
+        }
+
+        .our-products {
+            width: 100%;
+            color: #262626;
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1.2;
+            text-align: center;
+            margin: 0;
+            z-index: 243;
+        }
+
+        @media (min-width: 768px) {
+            .our-products {
+                font-size: 48px;
+                line-height: 72px;
+            }
+        }
+
+        .products-description {
+            width: 100%;
+            max-width: 800px;
+            color: #333333;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .products-description {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .products-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 40px;
+            position: relative;
+            z-index: 245;
+        }
+
+        @media (min-width: 768px) {
+            .products-container {
+                gap: 50px;
+            }
+        }
+
+        .category-tabs {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+            position: relative;
+            width: 100%;
+            max-width: 311px;
+            z-index: 246;
+        }
+
+        .tabs {
+            display: flex;
+            align-items: center;
+            position: relative;
+            width: 100%;
+            max-width: 233px;
+            padding: 10px;
+            border: 1px solid #dcf1a6;
+            z-index: 247;
+            border-radius: 8px;
+        }
+
+        .tab-active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            position: relative;
+            width: 114px;
+            padding: 10px 24px;
+            background: #234237;
+            z-index: 248;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .tab-text {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .tab-text {
+                font-size: 18px;
+            }
+        }
+
+        .tab-inactive {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            position: relative;
+            width: 99px;
+            padding: 10px 24px;
+            z-index: 250;
+            border-radius: 100px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .tab-inactive:hover {
+            background: rgba(202, 234, 122, 0.1);
+        }
+
+        .tab-inactive-text {
+            color: #4c4c4c;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .tab-inactive-text {
+                font-size: 18px;
+            }
+        }
+
+        .products-tagline {
+            width: 100%;
+            color: #4c4c4c;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            text-align: center;
+            white-space: nowrap;
+            z-index: 252;
+        }
+
+        @media (min-width: 768px) {
+            .products-tagline {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .products-grid {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 30px;
+            position: relative;
+            z-index: 253;
+        }
+
+        @media (min-width: 992px) {
+            .products-grid {
+                flex-direction: row;
+                align-items: stretch;
+                justify-content: center;
+            }
+        }
+
+        .product-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 8px;
+            position: relative;
+            z-index: auto;
+            text-align: center;
+        }
+
+        .product-name {
+            width: 100%;
+            color: #262626;
+            font-size: 24px;
+            font-weight: 600;
+            line-height: 1.3;
+            white-space: nowrap;
+            z-index: auto;
+        }
+
+        @media (min-width: 768px) {
+            .product-name {
+                font-size: 28px;
+            }
+        }
+
+        .product-subtitle {
+            width: 100%;
+            color: #4c4c4c;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            white-space: nowrap;
+            z-index: auto;
+        }
+
+        @media (min-width: 768px) {
+            .product-subtitle {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .product-description {
+            width: 100%;
+            color: #262626;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            text-align: center;
+            flex-grow: 1;
+        }
+
+        @media (min-width: 768px) {
+            .product-description {
+                font-size: 18px;
+                line-height: 27px;
+                text-align: left;
+            }
+        }
+
+        .product-details {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 20px;
+            position: relative;
+            z-index: auto;
+            margin-top: auto;
+        }
+
+        .product-price {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            position: relative;
+            width: auto;
+            z-index: auto;
+        }
+
+        .price-amount {
+            color: #2b5345;
+            font-size: 40px;
+            font-weight: 700;
+            line-height: 1.1;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .price-amount {
+                font-size: 50px;
+                line-height: 43.761px;
+            }
+        }
+
+        .price-unit {
+            color: #333333;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .price-unit {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .buy-now-text {
+            color: #262626;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 1.5;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .buy-now-text {
+                font-size: 18px;
+                line-height: 21.6px;
+            }
+        }
+
+        /* Footer Section */
+        .footer-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            position: relative;
+            width: 100%;
+            margin: 80px 0 0 0;
+            padding: 40px 20px;
+            background: #1a3129;
+            border-bottom: 1px solid #262626;
+        }
+
+        @media (min-width: 768px) {
+            .footer-section {
+                gap: 50px;
+                margin: 100px 0 0 0;
+                padding: 50px 40px;
+            }
+        }
+
+        .footer-top {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            position: relative;
+            gap: 30px;
+            z-index: 1;
+        }
+
+        @media (min-width: 992px) {
+            .footer-top {
+                flex-direction: row;
+                gap: 0;
+            }
+        }
+
+        .footer-logo {
+            width: 150px;
+            height: 35px;
+            position: relative;
+        }
+
+        @media (min-width: 768px) {
+            .footer-logo {
+                width: 194.625px;
+                height: 45px;
+            }
+        }
+
+        .footer-frame {
+            position: absolute;
+            width: 23.12%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/OO3gKBsXRm.png) no-repeat center;
+            background-size: 100% 100%;
+        }
+
+        .footer-gs-wellness {
+            position: absolute;
+            height: 60%;
+            top: 19.18%;
+            left: 32.98%;
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .footer-gs-wellness {
+                font-size: 18px;
+            }
+        }
+
+        .footer-nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            position: relative;
+            width: 100%;
+            z-index: 9;
+        }
+
+        @media (min-width: 768px) {
+            .footer-nav {
+                gap: 26px;
+                width: auto;
+            }
+        }
+
+        .footer-nav a {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+            text-decoration: none;
+            cursor: pointer;
+            transition: color 0.3s ease;
+            padding: 5px 10px;
+            border-radius: 4px;
+        }
+
+        .footer-nav a:hover {
+            color: #caea7a;
+            background: rgba(202, 234, 122, 0.1);
+        }
+
+        @media (min-width: 768px) {
+            .footer-nav a {
+                font-size: 18px;
+            }
+        }
+
+        .go-to-top-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            position: relative;
+            width: auto;
+            z-index: 5;
+            border-radius: 12px;
+            cursor: pointer;
+            padding: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .go-to-top-container:hover {
+            transform: translateY(-2px);
+        }
+
+        .go-to-top-text {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .go-to-top-text {
+                font-size: 18px;
+            }
+        }
+
+        .go-to-top-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+            position: relative;
+            width: 50px;
+            padding: 12px;
+            background: #234237;
+            z-index: 7;
+            border-radius: 73px;
+        }
+
+        @media (min-width: 768px) {
+            .go-to-top-btn {
+                width: 62px;
+                padding: 14px;
+            }
+        }
+
+        .arrow-up-icon {
+            width: 26px;
+            height: 26px;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/cZx3eFgLqD.png) no-repeat center;
+            background-size: cover;
+        }
+
+        @media (min-width: 768px) {
+            .arrow-up-icon {
+                width: 34px;
+                height: 34px;
+            }
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            position: relative;
+            padding: 20px;
+            background: #234237;
+            border: 1px solid #2b5345;
+            z-index: 17;
+            border-radius: 8px;
+            gap: 20px;
+        }
+
+        @media (min-width: 992px) {
+            .footer-bottom {
+                flex-direction: row;
+                padding: 16px 30px 16px 20px;
+                gap: 0;
+            }
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            position: relative;
+            width: 100%;
+            z-index: 18;
+        }
+
+        @media (min-width: 768px) {
+            .contact-info {
+                flex-direction: row;
+                align-items: flex-start;
+                width: auto;
+            }
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            position: relative;
+            padding: 12px;
+            border: 1px solid #2b5345;
+            border-radius: 6px;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            background: rgba(202, 234, 122, 0.1);
+            border-color: #caea7a;
+        }
+
+        @media (min-width: 768px) {
+            .contact-item {
+                width: auto;
+                padding: 14px;
+            }
+        }
+
+        .contact-icon {
+            width: 20px;
+            height: 20px;
+            background-size: cover;
+        }
+
+        @media (min-width: 768px) {
+            .contact-icon {
+                width: 24px;
+                height: 24px;
+            }
+        }
+
+        .contact-text {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 1.5;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .contact-text {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .copyright {
+            color: #f2f2f2;
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 1.5;
+            white-space: nowrap;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .copyright {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loadingScreen">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="bi bi-chevron-up"></i>
+    </div>
+
+    <div class="main-container">
+        <!-- Header -->
+        <div class="header">
+            <!-- Top Banner -->
+            <div class="top-banner">
+                <div class="container">
+                    <div class="abstract-design"></div>
+                    <div class="sub-container">
+                        <div class="icon">
+                            <div class="cricket-ball-fill"></div>
+                        </div>
+                        <span class="text">Transform your Health with GS Wellness</span>
+                    </div>
+                    <div class="icon-1"></div>
+                    <div class="abstract-design-2"></div>
+                </div>
+            </div>
+
+            <!-- Navbar -->
+            <div class="navbar">
+                <div class="logo">
+                    <div class="frame"></div>
+                    <span class="gs-wellness">GS WELLNESS</span>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="bi bi-list"></i>
+                </button>
+                <div class="container-3">
+                    <div class="buttons-container" id="navMenu">
+                        <a href="#" class="text-button">Home</a>
+                        <a href="../About page/about.html" class="text-decoration-none">
+                            <span class="text-button-4">About</span>
+                        </a>
+                        <a href="../Team page/team.html" class="text-decoration-none">
+                            <span class="text-button-5">Team</span>
+                        </a>
+                        <a href="../Process page/process.html" class="text-decoration-none">
+                            <span class="text-button-6">Process</span>
+                        </a>
+                        <a href="../Product Page/product.html" class="text-decoration-none">
+                            <span class="text-button-7">Products</span>
+                        </a>
+                        <a href="../Blog page/blog.html" class="text-decoration-none">
+                            <span class="text-button-8">Blog</span>
+                        </a>
+                    </div>
+                    <a href="../Contact page/contact.html" class="text-decoration-none">
+                        <div class="button">
+                            <span class="text-9">Contact Us</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <div class="image"></div>
+            <div class="container-a">
+                <div class="sub-container-b">
+                    <div class="container-c">
+                        <div class="sub-container-d">
+                            <div class="container-e">
+                                <span class="heading">Transform Your ❤️ Health with</span>
+                            </div>
+                            <span class="heading-f">GS Wellness<br />Coaching</span>
+                        </div>
+                        <span class="paragraph">
+                            Welcome to GS Wellness, a wellness brand proudly powered by
+                            Fohow, your partner in achieving a healthier and more balanced
+                            lifestyle. We provide high-quality wellness solutions designed
+                            to support immunity, energy, and overall well-being. Start your
+                            transformation today and experience wellness the natural way
+                            with GS Wellness
+                        </span>
+                    </div>
+                    <div class="buttons-container-10">
+                        <a href="#products" class="button-11">
+                            <span class="text-12">Shop Products</span>
+                        </a>
+                        <button class="button-13" id="bookAppointmentBtn">
+                            <span class="text-14">Book Appointment</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="sub-container-15">
+                    <div class="container-16"></div>
+                    <div class="text-17">
+                        <span class="plus">430+</span><span class="nbsp"> </span>
+                        <span class="happy-customers">Happy Customers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="features-section">
+            <div class="text-container">
+                <span class="heading-18">Features</span>
+                <span class="paragraph-19">
+                    Welcome to the Feature Section of GS Wellness, your ultimate
+                    destination for all things nutrition and wellness.
+                </span>
+            </div>
+            <div class="container-1a">
+                <!-- Row 1 -->
+                <div class="sub-container-1b">
+                    <div class="card">
+                        <div class="container-1c">
+                            <div class="icon-container">
+                                <div class="icon-1d">
+                                    <div class="camera-macro"></div>
+                                </div>
+                            </div>
+                            <span class="heading-1e">Personalized Wellness Solutions</span>
+                        </div>
+                        <span class="paragraph-1f">
+                            Experience wellness solutions tailored to your body and
+                            lifestyle. GS Wellness, powered by Fohow, offers carefully
+                            selected natural products designed to support immunity, energy,
+                            balance, and overall well-being—based on your personal health
+                            goals.
+                        </span>
+                    </div>
+                    <div class="card-20">
+                        <div class="container-21">
+                            <div class="icon-container-22">
+                                <div class="icon-23">
+                                    <div class="graduationcap-fill"></div>
+                                </div>
+                            </div>
+                            <span class="heading-24">Guidance from Wellness Experts</span>
+                        </div>
+                        <span class="paragraph-25">
+                            Our team of experienced and certified nutritionists will
+                            provide professional guidance and support throughout your
+                            journey. They will answer your questions, address your concerns,
+                            and keep you motivated as you work towards your goals.
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="sub-container-26">
+                    <div class="card-27">
+                        <div class="container-28">
+                            <div class="icon-container-29">
+                                <div class="icon-2a">
+                                    <div class="fork-knife"></div>
+                                </div>
+                            </div>
+                            <span class="heading-2b">Product Usage & Health Monitoring</span>
+                        </div>
+                        <span class="paragraph-2c">
+                            Track your wellness progress with proper product usage guidance
+                            and health monitoring tips. GS Wellness helps you understand how
+                            Fohow products work in your body and how to maximize their
+                            benefits for long-term results.
+                        </span>
+                    </div>
+                    <div class="card-2d">
+                        <div class="container-2e">
+                            <div class="icon-container-2f">
+                                <div class="icon-30">
+                                    <div class="wallet-pass-fill"></div>
+                                </div>
+                            </div>
+                            <span class="heading-31">Wellness Routines & Natural Care</span>
+                        </div>
+                        <span class="paragraph-32">
+                            Discover effective daily wellness routines using Fohow's
+                            natural health products. From immune support to vitality
+                            enhancement, our wellness plans help you stay consistent and
+                            enjoy a healthier lifestyle with ease.
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Row 3 -->
+                <div class="sub-container-33">
+                    <div class="card-34">
+                        <div class="container-35">
+                            <div class="icon-container-36">
+                                <div class="icon-37">
+                                    <div class="dumbbell-fill"></div>
+                                </div>
+                            </div>
+                            <span class="heading-38">Lifestyle & Holistic Wellness Support</span>
+                        </div>
+                        <span class="paragraph-39">
+                            True wellness goes beyond products. GS Wellness promotes a
+                            holistic approach—supporting healthy habits, stress management,
+                            and balanced living—to help you achieve sustainable health and
+                            vitality
+                        </span>
+                    </div>
+                    <div class="card-3a">
+                        <div class="container-3b">
+                            <div class="icon-container-3c">
+                                <div class="icon-3d">
+                                    <div class="backpack-fill"></div>
+                                </div>
+                            </div>
+                            <span class="heading-3e">Health Education & Wellness Awareness</span>
+                        </div>
+                        <span class="paragraph-3f">
+                            Learn more about natural health through wellness education and
+                            product knowledge sessions. GS Wellness empowers you with
+                            information on Fohow's science-based solutions, helping you make
+                            informed decisions for long-term well-being.
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Blogs Section -->
+        <div class="blogs-section">
+            <div class="text-container-40">
+                <span class="heading-41">Our Blogs</span>
+                <span class="paragraph-42">
+                    Our blog is a treasure trove of informative and engaging articles
+                    written by our team of specialists, dietitians, and wellness
+                    experts. Here's what you can expect from our blog.
+                </span>
+            </div>
+            <div class="container-43">
+                <!-- Left Column -->
+                <div class="sub-container-44">
+                    <!-- Blog 1 -->
+                    <div class="card-45">
+                        <div class="image-46"></div>
+                        <div class="container-47">
+                            <div class="text-container-48">
+                                <span class="text-49">Weight Loss</span>
+                                <span class="heading-4a">The Benefits of Hydration for Weight Loss</span>
+                            </div>
+                            <span class="paragraph-4b">
+                                Discover how staying hydrated can support your weight loss
+                                goals and improve overall health.
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Blog 2 -->
+                    <div class="card-56">
+                        <div class="image-57"></div>
+                        <div class="container-58">
+                            <div class="text-container-59">
+                                <span class="text-5a">Understanding Macronutrients</span>
+                                <span class="heading-5b">Carbohydrates, Proteins, and Fats</span>
+                            </div>
+                            <span class="paragraph-5c">
+                                Get a comprehensive understanding of macronutrients and their
+                                role in your diet for optimal health and weight
+                                management.
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="sub-container-68">
+                    <!-- Blog 3 -->
+                    <div class="card-69">
+                        <div class="image-6a"></div>
+                        <div class="container-6b">
+                            <div class="text-container-6c">
+                                <span class="text-6d">Mindful Eating</span>
+                                <span class="heading-6e">Cultivating a Healthy Relationship with Food</span>
+                            </div>
+                            <span class="paragraph-6f">
+                                Learn how practicing mindful eating can help you develop a
+                                healthier relationship with food and improve your overall
+                                well-being.
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Blog 4 -->
+                    <div class="card-7b">
+                        <div class="image-7c"></div>
+                        <div class="container-7d">
+                            <div class="text-container-7e">
+                                <span class="text-7f">Healthy Snacks on the Go</span>
+                                <span class="heading-80">Quick and Nutritious Options</span>
+                            </div>
+                            <span class="paragraph-81">
+                                Explore a variety of convenient and healthy snack ideas to
+                                keep you fueled throughout the day.
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonials Section -->
+        <div class="testimonials-section">
+            <div class="text-container-8d">
+                <span class="our-testimonials">Our Testimonials</span>
+                <span class="paragraph-8e">
+                    Our satisfied clients share their success stories and experiences
+                    on their journey to better health and well-being.
+                </span>
+            </div>
+            <div class="container-8f">
+                <div class="items-container">
+                    <!-- Testimonial 1 -->
+                    <div class="card-90">
+                        <div class="container-91">
+                            <div class="icon-92"></div>
+                            <span class="paragraph-93">
+                                Excellent customer support and guidance — they helped me
+                                choose the right products for my health goals.
+                            </span>
+                        </div>
+                        <div class="line"></div>
+                        <div class="container-94">
+                            <div class="image-95"></div>
+                            <span class="name-96">David L., New York, NY</span>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="card-97">
+                        <div class="container-98">
+                            <div class="icon-99"></div>
+                            <span class="paragraph-9a">
+                                I tried the Bio-Energo Massage at the wellness center. After
+                                just one session I felt more relaxed and refreshed.
+                            </span>
+                        </div>
+                        <div class="line-9b"></div>
+                        <div class="container-9c">
+                            <div class="image-9d"></div>
+                            <span class="name-9e">Carlos R., Miami, FL</span>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="card-9f">
+                        <div class="container-a0">
+                            <div class="icon-a1"></div>
+                            <span class="paragraph-a2">
+                                After using Fohow toothpaste regularly, it greatly improved
+                                my gum health — the pain and sensitivity went away and my
+                                teeth feel cleaner than ever.
+                            </span>
+                        </div>
+                        <div class="line-a3"></div>
+                        <div class="container-a4">
+                            <div class="image-a5"></div>
+                            <span class="name-a6">Jessica M., Dallas, TX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT SHOWCASE SECTION -->
+        <div class="products-section" id="products">
+            <div class="products-header">
+                <span class="our-products">Our Products</span>
+                <span class="products-description">
+                    Discover our premium wellness products designed to support your health journey. 
+                    Each product is carefully formulated with natural ingredients for optimal results.
+                </span>
+            </div>
+            <div class="products-container">
+                <div class="category-tabs">
+                    <div class="tabs">
+                        <div class="tab-active" id="wellnessTab">
+                            <span class="tab-text">Wellness</span>
+                        </div>
+                        <div class="tab-inactive" id="nutritionTab">
+                            <span class="tab-inactive-text">Nutrition</span>
+                        </div>
+                    </div>
+                    <span class="products-tagline">All Natural Ingredients</span>
+                </div>
+                <div class="products-grid">
+                    <!-- Product 1: Immune Booster -->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <div class="product-image" style="background: url('https://images.unsplash.com/photo-1550253009-6e2e8d4e3b7a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80') no-repeat center; background-size: cover;"></div>
+                        </div>
+                        <div class="product-header">
+                            <span class="product-name">Immune Booster</span>
+                            <span class="product-subtitle">Strengthen Your Defense System</span>
+                        </div>
+                        <span class="product-description">
+                            Our premium immune support formula with natural antioxidants, 
+                            vitamins, and minerals. Helps strengthen your body's natural 
+                            defense system and promotes overall wellness.
+                        </span>
+                        <div class="product-details">
+                            <div class="product-price">
+                                <span class="price-amount">$49</span>
+                                <span class="price-unit">/bottle</span>
+                            </div>
+                            <button class="buy-now-btn" data-product="Immune Booster">
+                                <span class="buy-now-text">Buy Now</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2: Energy Vitality -->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <div class="product-image" style="background: url('https://images.unsplash.com/photo-1595152452543-e5fc28ebc2b8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80') no-repeat center; background-size: cover;"></div>
+                        </div>
+                        <div class="product-header">
+                            <span class="product-name">Energy Vitality</span>
+                            <span class="product-subtitle">Boost Your Daily Energy</span>
+                        </div>
+                        <span class="product-description">
+                            Natural energy supplement designed to combat fatigue and 
+                            increase vitality. Contains herbal extracts and essential 
+                            nutrients for sustained energy throughout the day.
+                        </span>
+                        <div class="product-details">
+                            <div class="product-price">
+                                <span class="price-amount">$79</span>
+                                <span class="price-unit">/jar</span>
+                            </div>
+                            <button class="buy-now-btn" data-product="Energy Vitality">
+                                <span class="buy-now-text">Buy Now</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3: Sleep Well -->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <div class="product-image" style="background: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80') no-repeat center; background-size: cover;"></div>
+                        </div>
+                        <div class="product-header">
+                            <span class="product-name">Sleep Well</span>
+                            <span class="product-subtitle">Natural Sleep Support</span>
+                        </div>
+                        <span class="product-description">
+                            Herbal sleep aid formula that promotes relaxation and 
+                            restful sleep. Helps regulate sleep cycles and improve 
+                            sleep quality naturally without drowsiness.
+                        </span>
+                        <div class="product-details">
+                            <div class="product-price">
+                                <span class="price-amount">$99</span>
+                                <span class="price-unit">/package</span>
+                            </div>
+                            <button class="buy-now-btn" data-product="Sleep Well">
+                                <span class="buy-now-text">Buy Now</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Section -->
+        <div class="footer-section">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <div class="footer-frame"></div>
+                    <span class="footer-gs-wellness">GS WELLNESS</span>
+                </div>
+                <div class="footer-nav">
+                    <a href="#">Home</a>
+                    <a href="../About page/about.html">About</a>
+                    <a href="../Team page/team.html">Team</a>
+                    <a href="../Process page/process.html">Process</a>
+                    <a href="../Products page/products.html">Products</a>
+                    <a href="../Blog page/blog.html">Blog</a>
+                    <a href="../Contact page/contact.html">Contact</a>
+                </div>
+                <div class="go-to-top-container" id="goToTopBtn">
+                    <span class="go-to-top-text">Go To Top</span>
+                    <div class="go-to-top-btn">
+                        <div class="arrow-up-icon"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"></div>
+                        <span class="contact-text">ganiyatmustapha48@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"></div>
+                        <span class="contact-text">+234 806 196 5586</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"></div>
+                        <span class="contact-text">Somewhere in the World</span>
+                    </div>
+                </div>
+                <span class="copyright">© 2023 GS Wellness. All rights reserved.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Enhanced JavaScript -->
+    <script>
+        // Wait for DOM to load
+        document.addEventListener('DOMContentLoaded', function() {
+            // 1. Loading Screen
+            const loadingScreen = document.getElementById('loadingScreen');
+            setTimeout(() => {
+                loadingScreen.style.opacity = '0';
+                loadingScreen.style.visibility = 'hidden';
+            }, 1000);
+
+            // 2. Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navMenu = document.getElementById('navMenu');
+            
+            if (mobileMenuBtn && navMenu) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    navMenu.classList.toggle('show');
+                    const icon = mobileMenuBtn.querySelector('i');
+                    if (navMenu.classList.contains('show')) {
+                        icon.classList.remove('bi-list');
+                        icon.classList.add('bi-x');
+                    } else {
+                        icon.classList.remove('bi-x');
+                        icon.classList.add('bi-list');
+                    }
+                });
+
+                // Close menu when clicking outside
+                document.addEventListener('click', function(event) {
+                    if (!navMenu.contains(event.target) && !mobileMenuBtn.contains(event.target)) {
+                        navMenu.classList.remove('show');
+                        const icon = mobileMenuBtn.querySelector('i');
+                        icon.classList.remove('bi-x');
+                        icon.classList.add('bi-list');
+                    }
+                });
+            }
+
+            // 3. Back to Top Button
+            const backToTop = document.getElementById('backToTop');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 300) {
+                    backToTop.classList.add('show');
+                } else {
+                    backToTop.classList.remove('show');
+                }
+            });
+
+            backToTop.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+
+            // 4. Toast Notification Function
+            function showToast(message, type = 'info') {
+                const toastContainer = document.getElementById('toastContainer');
+                const toast = document.createElement('div');
+                toast.className = 'toast';
+                
+                let icon = '';
+                if (type === 'success') icon = '<i class="bi bi-check-circle-fill text-success"></i>';
+                else if (type === 'error') icon = '<i class="bi bi-exclamation-circle-fill text-danger"></i>';
+                else icon = '<i class="bi bi-info-circle-fill text-info"></i>';
+                
+                toast.innerHTML = `${icon}<span>${message}</span>`;
+                toastContainer.appendChild(toast);
+                
+                setTimeout(() => {
+                    toast.style.animation = 'slideIn 0.3s ease reverse';
+                    setTimeout(() => toast.remove(), 300);
+                }, 3000);
+            }
+
+            // 5. Book Appointment Button
+            const bookAppointmentBtn = document.getElementById('bookAppointmentBtn');
+            if (bookAppointmentBtn) {
+                bookAppointmentBtn.addEventListener('click', function() {
+                    showToast('Appointment booking feature coming soon!', 'info');
+                });
+            }
+
+            // 6. Product Tab Switching
+            const wellnessTab = document.getElementById('wellnessTab');
+            const nutritionTab = document.getElementById('nutritionTab');
+            
+            if (wellnessTab && nutritionTab) {
+                wellnessTab.addEventListener('click', function() {
+                    wellnessTab.classList.add('tab-active');
+                    nutritionTab.classList.remove('tab-active');
+                    nutritionTab.classList.add('tab-inactive');
+                    showToast('Showing wellness products', 'info');
+                });
+
+                nutritionTab.addEventListener('click', function() {
+                    nutritionTab.classList.add('tab-active');
+                    wellnessTab.classList.remove('tab-active');
+                    wellnessTab.classList.add('tab-inactive');
+                    showToast('Nutrition products coming soon!', 'info');
+                });
+            }
+
+            // 7. Buy Now Buttons
+            document.querySelectorAll('.buy-now-btn').forEach(button => {
+                button.addEventListener('click', function() {
+                    const productName = this.getAttribute('data-product');
+                    showToast(`${productName} added to cart!`, 'success');
+                    
+                    // Simulate cart update
+                    setTimeout(() => {
+                        // You can add actual cart functionality here
+                    }, 500);
+                });
+            });
+
+            // 8. Smooth Scrolling for Anchor Links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    if (this.getAttribute('href') === '#') return;
+                    
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                        
+                        // Close mobile menu if open
+                        if (navMenu && navMenu.classList.contains('show')) {
+                            navMenu.classList.remove('show');
+                            const icon = mobileMenuBtn.querySelector('i');
+                            icon.classList.remove('bi-x');
+                            icon.classList.add('bi-list');
+                        }
+                    }
+                });
+            });
+
+            // 9. Form Validation Helper (for contact page)
+            window.validateForm = function(formId) {
+                const form = document.getElementById(formId);
+                if (!form) return false;
+                
+                let isValid = true;
+                const inputs = form.querySelectorAll('input[required], textarea[required]');
+                
+                inputs.forEach(input => {
+                    if (!input.value.trim()) {
+                        input.classList.add('is-invalid');
+                        isValid = false;
+                    } else {
+                        input.classList.remove('is-invalid');
+                        input.classList.add('is-valid');
+                    }
+                    
+                    // Email validation
+                    if (input.type === 'email') {
+                        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                        if (!emailPattern.test(input.value.trim())) {
+                            input.classList.add('is-invalid');
+                            isValid = false;
+                        }
+                    }
+                });
+                
+                return isValid;
+            };
+
+            // 10. Initialize Tooltips
+            const tooltips = document.querySelectorAll('[data-tooltip]');
+            tooltips.forEach(element => {
+                element.addEventListener('mouseenter', function() {
+                    // Bootstrap tooltip would be better, but this is a simple implementation
+                });
+            });
+
+            // 11. Lazy Loading Images
+            const images = document.querySelectorAll('.product-image, .blog-image');
+            const imageObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        if (img.dataset.src) {
+                            img.src = img.dataset.src;
+                        }
+                        imageObserver.unobserve(img);
+                    }
+                });
+            });
+
+            images.forEach(img => {
+                if (img.dataset.src) {
+                    imageObserver.observe(img);
+                }
+            });
+
+            // 12. Accessibility Improvements
+            document.addEventListener('keydown', function(e) {
+                // Escape key closes mobile menu
+                if (e.key === 'Escape' && navMenu && navMenu.classList.contains('show')) {
+                    navMenu.classList.remove('show');
+                    const icon = mobileMenuBtn.querySelector('i');
+                    icon.classList.remove('bi-x');
+                    icon.classList.add('bi-list');
+                }
+                
+                // Tab key navigation highlight
+                if (e.key === 'Tab') {
+                    document.body.classList.add('keyboard-navigation');
+                }
+            });
+
+            document.addEventListener('mousedown', function() {
+                document.body.classList.remove('keyboard-navigation');
+            });
+
+            // 13. Cart Counter (Demo)
+            let cartCount = 0;
+            const cartButtons = document.querySelectorAll('.buy-now-btn');
+            cartButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    cartCount++;
+                    // You can update a cart counter element here
+                    console.log(`Cart items: ${cartCount}`);
+                });
+            });
+
+            // 14. Print Functionality
+            const printButtons = document.querySelectorAll('.print-btn');
+            printButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    window.print();
+                });
+            });
+
+            // 15. Initialize with a welcome message
+            setTimeout(() => {
+                showToast('Welcome to GS Wellness! 🎉', 'success');
+            }, 1500);
+
+            // 16. Enhanced Product Image Loading
+            const productImages = document.querySelectorAll('.product-image[style*="background: url"]');
+            productImages.forEach(img => {
+                const src = img.style.backgroundImage.match(/url\(['"]?([^'"]+)['"]?\)/)[1];
+                const tempImage = new Image();
+                tempImage.src = src;
+                tempImage.onload = () => {
+                    img.style.opacity = '1';
+                };
+                tempImage.onerror = () => {
+                    img.style.backgroundImage = 'url(https://via.placeholder.com/300x200/1a3129/ffffff?text=GS+Wellness)';
+                };
+            });
+        });
+
+        // Add keyboard navigation styles
+        const style = document.createElement('style');
+        style.textContent = `
+            .keyboard-navigation *:focus {
+                outline: 2px solid #caea7a !important;
+                outline-offset: 2px !important;
+            }
+            
+            @media print {
+                .no-print,
+                .back-to-top,
+                .mobile-menu-btn {
+                    display: none !important;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>

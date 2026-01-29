@@ -1,0 +1,1554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GS WELLNESS - Our Process</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600&display=swap">
+    <style>
+        :root {
+            --default-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                Ubuntu, "Helvetica Neue", Helvetica, Arial, "PingFang SC",
+                "Hiragino Sans GB", "Microsoft Yahei UI", "Microsoft Yahei",
+                "Source Han Sans CN", sans-serif;
+        }
+
+        body {
+            background: #f9fcf2;
+            font-family: 'Urbanist', var(--default-font-family);
+            overflow-x: hidden;
+            width: 100%;
+            max-width: 1920px;
+            margin: 0 auto;
+        }
+
+        /* Top Banner - ENHANCED */
+        .top-banner {
+            background: #1a3129;
+            border-top: 1px solid #234237;
+            padding: 14px 20px;
+        }
+
+        @media (min-width: 1200px) {
+            .top-banner {
+                padding: 14px 162px;
+            }
+        }
+
+        .banner-container {
+            background: #234237;
+            border: 1px solid #2b5345;
+            border-radius: 6px;
+            position: relative;
+            overflow: hidden;
+            padding: 10px 20px;
+            width: 100%;
+        }
+
+        .abstract-design, .abstract-design-2 {
+            display: none;
+        }
+
+        @media (min-width: 1400px) {
+            .abstract-design, .abstract-design-2 {
+                display: block;
+                position: absolute;
+                width: 120px;
+                height: 70px;
+                top: 50%;
+                transform: translateY(-50%);
+                background-size: contain;
+                background-repeat: no-repeat;
+                opacity: 0.7;
+            }
+            
+            .abstract-design {
+                left: 20px;
+                background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/X0wrrQm5vi.png);
+            }
+            
+            .abstract-design-2 {
+                right: 20px;
+                background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/VXHDpEvz6W.png);
+            }
+        }
+
+        .text {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 21.6px;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        @media (min-width: 768px) {
+            .text {
+                font-size: 18px;
+            }
+        }
+
+        .cricket-ball-fill {
+            width: 20px;
+            height: 20px;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/srXZ0zijfw.png) no-repeat center;
+            background-size: 100% 100%;
+            flex-shrink: 0;
+        }
+
+        .icon-1 {
+            display: none;
+        }
+
+        @media (min-width: 1400px) {
+            .icon-1 {
+                display: block;
+                width: 24px;
+                height: 24px;
+                background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/xEwoEqHuuo.png) no-repeat center;
+                background-size: cover;
+                opacity: 0.7;
+            }
+        }
+
+        /* Navbar - ENHANCED */
+        .navbar-custom {
+            background: #1a3129;
+            border-top: 1px solid #edf8d2;
+            padding: 20px;
+            width: 100%;
+        }
+
+        @media (min-width: 1200px) {
+            .navbar-custom {
+                padding: 20px 162px;
+            }
+        }
+
+        .full-width-container {
+            width: 100%;
+            max-width: 1920px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        @media (min-width: 1200px) {
+            .full-width-container {
+                padding: 0;
+            }
+        }
+
+        .logo {
+            position: relative;
+            width: 150px;
+            height: 35px;
+        }
+
+        @media (min-width: 768px) {
+            .logo {
+                width: 194.625px;
+                height: 45px;
+            }
+        }
+
+        .frame {
+            position: absolute;
+            width: 23.12%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/BZikwozWft.png) no-repeat center;
+            background-size: 100% 100%;
+        }
+
+        .gs-wellness {
+            position: absolute;
+            height: 60%;
+            top: 19.17%;
+            left: 32.98%;
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .gs-wellness {
+                font-size: 18px;
+            }
+        }
+
+        .nav-link-custom {
+            color: #f9fcf2;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+            padding: 8px 12px !important;
+            margin-right: 15px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .nav-link-custom:hover {
+            color: #caea7a;
+            background: rgba(202, 234, 122, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .nav-link-custom.home {
+            color: #caea7a;
+            background: rgba(202, 234, 122, 0.15);
+        }
+
+        @media (min-width: 768px) {
+            .nav-link-custom {
+                font-size: 18px;
+                margin-right: 26px;
+            }
+        }
+
+        .btn-contact {
+            background: #caea7a;
+            color: #262626;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            padding: 12px 20px;
+            border-radius: 8px;
+            border: none;
+            white-space: nowrap;
+            text-decoration: none;
+            display: inline-block;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-contact:hover {
+            background: #b8d967;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(202, 234, 122, 0.3);
+        }
+
+        @media (min-width: 768px) {
+            .btn-contact {
+                font-size: 18px;
+                padding: 14px 24px;
+            }
+        }
+
+        /* Hero Section - ENHANCED */
+        .container-custom {
+            width: 100%;
+            max-width: 1596px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        @media (min-width: 1200px) {
+            .container-custom {
+                padding: 0;
+            }
+        }
+
+        .hero-section {
+            background: #f6fbe9;
+            border: 1px solid #e4f4bc;
+            border-radius: 12px 12px 0 0;
+            padding: 60px 20px;
+            position: relative;
+            overflow: hidden;
+            margin-top: 40px;
+        }
+
+        @media (min-width: 768px) {
+            .hero-section {
+                padding: 80px 40px;
+                margin-top: 60px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .hero-section {
+                padding: 100px;
+                margin-top: 80px;
+            }
+        }
+
+        .abstract-design-b {
+            display: none;
+        }
+
+        @media (min-width: 1400px) {
+            .abstract-design-b {
+                display: block;
+                position: absolute;
+                width: 90%;
+                max-width: 749px;
+                height: 200px;
+                top: -20px;
+                left: 50%;
+                background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/Z8tJ3kmcvX.png) no-repeat center;
+                background-size: contain;
+                transform: translateX(-50%);
+                opacity: 0.1;
+                z-index: 1;
+            }
+        }
+
+        .icon-container-custom {
+            width: 70px;
+            height: 70px;
+            padding: 15px;
+            background: #caea7a;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (min-width: 768px) {
+            .icon-container-custom {
+                width: 90px;
+                height: 90px;
+                padding: 20px;
+                margin-bottom: 40px;
+            }
+        }
+
+        .icon-c {
+            width: 40px;
+            height: 40px;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/s8DLB7orQm.png) no-repeat center;
+            background-size: contain;
+        }
+
+        @media (min-width: 768px) {
+            .icon-c {
+                width: 50px;
+                height: 50px;
+            }
+        }
+
+        .heading {
+            color: #262626;
+            font-size: 32px;
+            font-weight: 600;
+            line-height: 1.2;
+            white-space: nowrap;
+            text-align: center;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (min-width: 768px) {
+            .heading {
+                font-size: 40px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .heading {
+                font-size: 48px;
+                line-height: 72px;
+            }
+        }
+
+        .paragraph {
+            color: #333333;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (min-width: 768px) {
+            .paragraph {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        /* How It Works Section - ENHANCED */
+        .section-heading {
+            color: #262626;
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 1.2;
+            white-space: nowrap;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .section-heading {
+                font-size: 40px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .section-heading {
+                font-size: 48px;
+                line-height: 72px;
+            }
+        }
+
+        .section-paragraph {
+            color: #333333;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 40px;
+        }
+
+        @media (min-width: 768px) {
+            .section-paragraph {
+                font-size: 18px;
+                line-height: 27px;
+                margin-bottom: 60px;
+            }
+        }
+
+        /* Process Cards - ENHANCED */
+        .process-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        @media (min-width: 992px) {
+            .process-steps {
+                gap: 60px;
+            }
+        }
+
+        .process-row {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        @media (min-width: 992px) {
+            .process-row {
+                flex-direction: row;
+                gap: 40px;
+            }
+        }
+
+        .process-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            flex: 1;
+        }
+
+        @media (min-width: 768px) {
+            .process-card {
+                gap: 30px;
+            }
+        }
+
+        @media (min-width: 1400px) {
+            .process-card {
+                gap: 40px;
+            }
+        }
+
+        .process-number {
+            color: #458671;
+            font-size: 60px;
+            font-weight: 700;
+            line-height: 1;
+            height: 80px;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .process-number::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background: rgba(202, 234, 122, 0.2);
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        @media (min-width: 768px) {
+            .process-number {
+                font-size: 80px;
+                height: 120px;
+                width: 150px;
+            }
+            
+            .process-number::after {
+                width: 120px;
+                height: 120px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .process-number {
+                font-size: 120px;
+                height: 180px;
+                width: 200px;
+            }
+            
+            .process-number::after {
+                width: 180px;
+                height: 180px;
+            }
+        }
+
+        @media (min-width: 1400px) {
+            .process-number {
+                font-size: 150px;
+                line-height: 225px;
+                height: 225px;
+                width: 250px;
+                margin-bottom: -90px;
+            }
+            
+            .process-number::after {
+                width: 225px;
+                height: 225px;
+            }
+        }
+
+        .process-content {
+            background: #f6fbe9;
+            border: 1px solid #edf8d2;
+            border-radius: 12px;
+            padding: 30px;
+            width: 100%;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .process-content:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border-color: #caea7a;
+        }
+
+        @media (min-width: 768px) {
+            .process-content {
+                padding: 40px;
+            }
+        }
+
+        @media (min-width: 1400px) {
+            .process-content {
+                padding: 50px;
+            }
+        }
+
+        .process-icon-container {
+            width: 50px;
+            padding: 10px;
+            background: #caea7a;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .process-icon-container {
+                width: 66px;
+                padding: 16px;
+            }
+        }
+
+        .process-icon {
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media (min-width: 768px) {
+            .process-icon {
+                width: 34px;
+                height: 34px;
+            }
+        }
+
+        .flag-crossed-fill,
+        .basket-fill,
+        .clipboard-fill,
+        .fork-knife,
+        .airpodsmax,
+        .bolt-shield-fill,
+        .pin-fill,
+        .graduation-cap-fill,
+        .backpack-fill,
+        .cup-and-saucer-fill {
+            width: 100%;
+            height: 100%;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        .flag-crossed-fill { background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/epn4AWCQrE.png); }
+        .basket-fill { background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/Bwmzj8TV3M.png); }
+        .clipboard-fill { background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/SicEeSC7AE.png); }
+        .fork-knife { background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/f5nXYms43H.png); }
+        .airpodsmax { background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/74dVrgLtdk.png); }
+        .bolt-shield-fill { background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/18foDpS90U.png); }
+        .pin-fill { background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/QPM9KxmntV.png); }
+        .graduation-cap-fill { background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/4Zp50Wdvnw.png); }
+        .backpack-fill { background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/nu1SAMzBAV.png); }
+        .cup-and-saucer-fill { background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/P7ZN5R4p3P.png); }
+
+        .process-title {
+            color: #262626;
+            font-size: 20px;
+            font-weight: 600;
+            line-height: 1.2;
+            white-space: nowrap;
+            margin-bottom: 15px;
+        }
+
+        @media (min-width: 768px) {
+            .process-title {
+                font-size: 22px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .process-title {
+                font-size: 24px;
+                line-height: 36px;
+            }
+        }
+
+        .process-description {
+            color: #4c4c4c;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+        }
+
+        @media (min-width: 768px) {
+            .process-description {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        /* CTA Section - ENHANCED */
+        .cta-section {
+            background: #f6fbe9;
+            border: 1px solid #e4f4bc;
+            border-radius: 12px;
+            padding: 40px;
+            position: relative;
+            overflow: hidden;
+            margin-top: 60px;
+        }
+
+        @media (min-width: 768px) {
+            .cta-section {
+                padding: 60px;
+                margin-top: 80px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .cta-section {
+                padding: 80px;
+                margin-top: 100px;
+            }
+        }
+
+        .abstract-design-5c, .abstract-design-61 {
+            display: none;
+        }
+
+        @media (min-width: 1400px) {
+            .abstract-design-5c, .abstract-design-61 {
+                display: block;
+                position: absolute;
+                background-size: contain;
+                background-repeat: no-repeat;
+                opacity: 0.2;
+                z-index: 1;
+            }
+            
+            .abstract-design-5c {
+                width: 150px;
+                height: 100px;
+                top: -20px;
+                left: -40px;
+                background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/QAVDypFRZK.png);
+            }
+            
+            .abstract-design-61 {
+                width: 120px;
+                height: 120px;
+                top: 50%;
+                right: -30px;
+                transform: translateY(-50%);
+                background-image: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/eo6Woa08HX.png);
+            }
+        }
+
+        .transformative-journey {
+            color: #262626;
+            font-size: 24px;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (min-width: 768px) {
+            .transformative-journey {
+                font-size: 28px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .transformative-journey {
+                font-size: 34px;
+                line-height: 51px;
+            }
+        }
+
+        .paragraph-5e {
+            color: #333333;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.6;
+            white-space: normal;
+            position: relative;
+            z-index: 2;
+        }
+
+        @media (min-width: 768px) {
+            .paragraph-5e {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .btn-book-now {
+            background: #caea7a;
+            color: #262626;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            padding: 14px 24px;
+            border-radius: 8px;
+            border: none;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            max-width: 200px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .btn-book-now:hover {
+            background: #b8d967;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(202, 234, 122, 0.3);
+        }
+
+        @media (min-width: 768px) {
+            .btn-book-now {
+                font-size: 18px;
+                padding: 18px 24px;
+                width: auto;
+            }
+        }
+
+        /* Footer - ENHANCED */
+        .footer-section {
+            background: #1a3129;
+            border-bottom: 1px solid #262626;
+            padding: 40px 20px;
+            margin-top: 60px;
+            width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            .footer-section {
+                padding: 50px 40px;
+                margin-top: 80px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .footer-section {
+                padding: 50px 162px;
+                margin-top: 100px;
+            }
+        }
+
+        .footer-logo {
+            position: relative;
+            width: 150px;
+            height: 35px;
+        }
+
+        @media (min-width: 768px) {
+            .footer-logo {
+                width: 194.625px;
+                height: 45px;
+            }
+        }
+
+        .frame-64 {
+            position: absolute;
+            width: 23.12%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/YUr10fWYFq.png) no-repeat center;
+            background-size: 100% 100%;
+        }
+
+        .gs-wellness-65 {
+            position: absolute;
+            height: 60%;
+            top: 19.18%;
+            left: 32.98%;
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .gs-wellness-65 {
+                font-size: 18px;
+            }
+        }
+
+        /* FIXED: Footer Navigation Styles - ENHANCED */
+        .footer-nav {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+            margin-right: 15px;
+            text-decoration: none;
+            cursor: pointer;
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        .footer-nav:hover {
+            color: #caea7a;
+            background: rgba(202, 234, 122, 0.1);
+            text-decoration: none;
+            transform: translateY(-2px);
+        }
+
+        @media (min-width: 768px) {
+            .footer-nav {
+                font-size: 18px;
+                margin-right: 26px;
+            }
+        }
+
+        .go-to-top {
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 27px;
+            white-space: nowrap;
+        }
+
+        @media (min-width: 768px) {
+            .go-to-top {
+                font-size: 18px;
+            }
+        }
+
+        .btn-top {
+            background: #234237;
+            border-radius: 73px;
+            padding: 12px;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-top:hover {
+            background: #2b5345;
+            transform: translateY(-2px);
+        }
+
+        @media (min-width: 768px) {
+            .btn-top {
+                width: 62px;
+                height: 62px;
+                padding: 14px;
+            }
+        }
+
+        .arrow-small-up {
+            width: 26px;
+            height: 26px;
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/5MhUG7MjnX.png) no-repeat center;
+            background-size: cover;
+        }
+
+        @media (min-width: 768px) {
+            .arrow-small-up {
+                width: 34px;
+                height: 34px;
+            }
+        }
+
+        .footer-bottom {
+            background: #234237;
+            border: 1px solid #2b5345;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (min-width: 768px) {
+            .footer-bottom {
+                padding: 16px 30px 16px 20px;
+            }
+        }
+
+        .contact-item {
+            border: 1px solid #2b5345;
+            border-radius: 6px;
+            padding: 12px;
+            white-space: nowrap;
+            margin-bottom: 10px;
+            width: 100%;
+        }
+
+        @media (min-width: 768px) {
+            .contact-item {
+                padding: 14px;
+                margin-bottom: 0;
+                width: auto;
+                margin-right: 15px;
+            }
+            
+            .contact-item:last-child {
+                margin-right: 0;
+            }
+        }
+
+        .contact-icon {
+            width: 20px;
+            height: 20px;
+            background-size: cover;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        @media (min-width: 768px) {
+            .contact-icon {
+                width: 24px;
+                height: 24px;
+            }
+        }
+
+        .icon-email {
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/d8ca7QCjex.png) no-repeat center;
+        }
+
+        .icon-phone {
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/yR2hfbSn3o.png) no-repeat center;
+        }
+
+        .icon-location {
+            background: url(https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-01-05/iyqZ6F8GDh.png) no-repeat center;
+        }
+
+        .contact-text {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+
+        @media (min-width: 768px) {
+            .contact-text {
+                font-size: 18px;
+                line-height: 27px;
+            }
+        }
+
+        .copyright {
+            color: #f2f2f2;
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 1.5;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .copyright {
+                font-size: 18px;
+                line-height: 27px;
+                margin-top: 0;
+                text-align: right;
+            }
+        }
+
+        /* Scroll to top button */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: #caea7a;
+            color: #262626;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            border: none;
+            font-size: 20px;
+        }
+
+        .scroll-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Process step animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .process-card {
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+        }
+
+        .process-card:nth-child(1) { animation-delay: 0.1s; }
+        .process-card:nth-child(2) { animation-delay: 0.2s; }
+        .process-card:nth-child(3) { animation-delay: 0.3s; }
+        .process-card:nth-child(4) { animation-delay: 0.4s; }
+        .process-card:nth-child(5) { animation-delay: 0.5s; }
+        .process-card:nth-child(6) { animation-delay: 0.6s; }
+        .process-card:nth-child(7) { animation-delay: 0.7s; }
+        .process-card:nth-child(8) { animation-delay: 0.8s; }
+        .process-card:nth-child(9) { animation-delay: 0.9s; }
+        .process-card:nth-child(10) { animation-delay: 1s; }
+    </style>
+</head>
+<body>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <div class="container full-width-container">
+            <div class="banner-container position-relative d-flex justify-content-center align-items-center">
+                <div class="abstract-design"></div>
+                <div class="d-flex align-items-center me-3">
+                    <div class="cricket-ball-fill"></div>
+                    <span class="text ms-2">Transform your Health with Gs Wellness</span>
+                </div>
+                <div class="icon-1"></div>
+                <div class="abstract-design-2"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <div class="navbar-custom">
+        <div class="container full-width-container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <div class="logo mb-3 mb-md-0">
+                <div class="frame"></div>
+                <span class="gs-wellness">GS WELLNESS</span>
+            </div>
+            <div class="d-flex flex-column flex-md-row align-items-center">
+                <div class="d-flex flex-wrap align-items-center justify-content-center mb-3 mb-md-0">
+                    <a href="../Home Page/index.html" class="nav-link-custom me-2 me-md-4">Home</a>
+                    <a href="../About page/about.html" class="nav-link-custom me-2 me-md-4">About</a>
+                    <a href="../Team page/team.html" class="nav-link-custom me-2 me-md-4">Team</a>
+                    <a href="#" class="nav-link-custom home me-2 me-md-4">Process</a>
+                    <a href="../Product page/product.html" class="nav-link-custom me-2 me-md-4">Product</a>
+                    <a href="../Blog page/blog.html" class="nav-link-custom me-2 me-md-4">Blog</a>
+                </div>
+                <a href="../Contact page/contact.html" class="btn-contact text-decoration-none">Contact Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container container-custom mt-4 mt-md-5">
+        <!-- Hero Section -->
+        <div class="hero-section position-relative mb-4 mb-md-5">
+            <div class="abstract-design-b"></div>
+            <div class="d-flex flex-column align-items-center">
+                <div class="icon-container-custom d-flex align-items-center justify-content-center mb-4 mb-md-5">
+                    <div class="icon-c"></div>
+                </div>
+                <div class="text-center">
+                    <h1 class="heading mb-3 mb-md-4">Your Journey to Health and Wellness</h1>
+                    <p class="paragraph">
+                        At Gs Wellness, we believe in providing a personalized and comprehensive approach to help you achieve your health and wellness goals. Our "How it Works" process is designed to guide you through each step of your journey, ensuring that you receive the support, knowledge, and tools you need to succeed. Here's a detailed breakdown of our process:
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- How It Works Section -->
+        <div class="text-center mb-4 mb-md-5">
+            <h2 class="section-heading mb-3">How It Works</h2>
+            <p class="section-paragraph">
+                We provide a step-by-step guide on how to get started on your journey towards better health and wellness. We are here to simplify the process and make it easy for you to navigate our platform and access the resources you need to achieve your goals. Here's how it works
+            </p>
+        </div>
+
+        <!-- Process Steps -->
+        <div class="process-steps">
+            <!-- Row 1 -->
+            <div class="process-row">
+                <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+                    <div class="process-card">
+                        <div class="process-number">01</div>
+                        <div class="process-content">
+                            <div class="d-flex align-items-center mb-3 mb-md-4">
+                                <div class="process-icon-container d-flex align-items-center justify-content-center me-3">
+                                    <div class="process-icon">
+                                        <div class="flag-crossed-fill"></div>
+                                    </div>
+                                </div>
+                                <h3 class="process-title m-0">Initial Consultation</h3>
+                            </div>
+                            <p class="process-description">
+                                We start by scheduling an initial consultation, either in person or through a convenient online meeting. During this session, we will discuss your health history, lifestyle, goals, and any specific dietary requirements.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="process-card">
+                        <div class="process-number">02</div>
+                        <div class="process-content">
+                            <div class="d-flex align-items-center mb-3 mb-md-4">
+                                <div class="process-icon-container d-flex align-items-center justify-content-center me-3">
+                                    <div class="process-icon">
+                                        <div class="basket-fill"></div>
+                                    </div>
+                                </div>
+                                <h3 class="process-title m-0">Assessing Your Needs</h3>
+                            </div>
+                            <p class="process-description">
+                                Our team of experienced wellness and dietitians will conduct a thorough assessment of your nutritional needs and create a personalized plan tailored to your unique requirements.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="process-row">
+                <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+                    <div class="process-card">
+                        <div class="process-number">03</div>
+                        <div class="process-content">
+                            <div class="d-flex align-items-center mb-3 mb-md-4">
+                                <div class="process-icon-container d-flex align-items-center justify-content-center me-3">
+                                    <div class="process-icon">
+                                        <div class="clipboard-fill"></div>
+                                    </div>
+                                </div>
+                                <h3 class="process-title m-0">Personalized Nutrition Plan</h3>
+                            </div>
+                            <p class="process-description">
+                                Based on the information gathered, we will develop a personalized nutrition plan that takes into account your dietary preferences, lifestyle, and health goals. This plan will provide you with clear guidelines on what to eat, portion sizes, and meal timing.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="process-card">
+                        <div class="process-number">04</div>
+                        <div class="process-content">
+                            <div class="d-flex align-items-center mb-3 mb-md-4">
+                                <div class="process-icon-container d-flex align-items-center justify-content-center me-3">
+                                    <div class="process-icon">
+                                        <div class="fork-knife"></div>
+                                    </div>
+                                </div>
+                                <h3 class="process-title m-0">Meal Planning and Recipes</h3>
+                            </div>
+                            <p class="process-description">
+                                To make your journey easier, we will provide you with a variety of delicious and nutritious meal options, along with recipes that align with your personalized nutrition plan.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="process-row">
+                <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+                    <div class="process-card">
+                        <div class="process-number">05</div>
+                        <div class="process-content">
+                            <div class="d-flex align-items-center mb-3 mb-md-4">
+                                <div class="process-icon-container d-flex align-items-center justify-content-center me-3">
+                                    <div class="process-icon">
+                                        <div class="airpodsmax"></div>
+                                    </div>
+                                </div>
+                                <h3 class="process-title m-0">Ongoing Support</h3>
+                            </div>
+                            <p class="process-description">
+                                Throughout your journey, our team of nutrition experts will be there to provide ongoing support, answer your questions, and offer guidance. We believe in the power of continuous encouragement to help you stay motivated and achieve long-term success.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="process-card">
+                        <div class="process-number">06</div>
+                        <div class="process-content">
+                            <div class="d-flex align-items-center mb-3 mb-md-4">
+                                <div class="process-icon-container d-flex align-items-center justify-content-center me-3">
+                                    <div class="process-icon">
+                                        <div class="bolt-shield-fill"></div>
+                                    </div>
+                                </div>
+                                <h3 class="process-title m-0">Progress Tracking</h3>
+                            </div>
+                            <p class="process-description">
+                                We encourage you to track your progress using our user-friendly mobile app or website tools. You can log your meals, monitor your weight, and track your physical activity, allowing you to have a clear picture of your progress and make any necessary adjustments.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 4 -->
+            <div class="process-row">
+                <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+                    <div class="process-card">
+                        <div class="process-number">07</div>
+                        <div class="process-content">
+                            <div class="d-flex align-items-center mb-3 mb-md-4">
+                                <div class="process-icon-container d-flex align-items-center justify-content-center me-3">
+                                    <div class="process-icon">
+                                        <div class="pin-fill"></div>
+                                    </div>
+                                </div>
+                                <h3 class="process-title m-0">Regular Check-ins</h3>
+                            </div>
+                            <p class="process-description">
+                                We will schedule regular check-ins to review your progress, address any concerns, and make any necessary adjustments to your nutrition plan. Our goal is to ensure that you are consistently moving towards your desired outcomes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="process-card">
+                        <div class="process-number">08</div>
+                        <div class="process-content">
+                            <div class="d-flex align-items-center mb-3 mb-md-4">
+                                <div class="process-icon-container d-flex align-items-center justify-content-center me-3">
+                                    <div class="process-icon">
+                                        <div class="graduation-cap-fill"></div>
+                                    </div>
+                                </div>
+                                <h3 class="process-title m-0">Education and Resources</h3>
+                            </div>
+                            <p class="process-description">
+                                Along the way, we will provide you with educational resources, such as articles, guides, and videos, to enhance your understanding of nutrition and empower you to make informed choices for a healthier lifestyle.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 5 -->
+            <div class="process-row">
+                <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+                    <div class="process-card">
+                        <div class="process-number">09</div>
+                        <div class="process-content">
+                            <div class="d-flex align-items-center mb-3 mb-md-4">
+                                <div class="process-icon-container d-flex align-items-center justify-content-center me-3">
+                                    <div class="process-icon">
+                                        <div class="backpack-fill"></div>
+                                    </div>
+                                </div>
+                                <h3 class="process-title m-0">Fine-Tuning and Adjustments</h3>
+                            </div>
+                            <p class="process-description">
+                                As your journey progresses and your goals evolve, we will fine-tune and make adjustments to your nutrition plan to ensure that it continues to align with your changing needs.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="process-card">
+                        <div class="process-number">10</div>
+                        <div class="process-content">
+                            <div class="d-flex align-items-center mb-3 mb-md-4">
+                                <div class="process-icon-container d-flex align-items-center justify-content-center me-3">
+                                    <div class="process-icon">
+                                        <div class="cup-and-saucer-fill"></div>
+                                    </div>
+                                </div>
+                                <h3 class="process-title m-0">Sustainable Lifestyle Habits</h3>
+                            </div>
+                            <p class="process-description">
+                                Our ultimate goal is to help you develop sustainable lifestyle habits that will support your long-term health and wellness. We will equip you with the knowledge and skills to maintain your progress even after you've completed the program.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-section position-relative">
+            <div class="abstract-design-5c"></div>
+            <div class="abstract-design-61"></div>
+            <div class="row align-items-center">
+                <div class="col-12 col-lg-9 mb-4 mb-lg-0">
+                    <h2 class="transformative-journey mb-3">Are you ready to embark on a transformative journey towards better health and wellness?</h2>
+                    <p class="paragraph-5e">Join us at Gs Wellness and let us guide you on the path to a healthier and happier you.</p>
+                </div>
+                <div class="col-12 col-lg-3 text-lg-end">
+                    <button class="btn-book-now">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-section">
+        <div class="container full-width-container">
+            <!-- Top Footer -->
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center mb-4 mb-md-5">
+                <div class="footer-logo mb-4 mb-md-0">
+                    <div class="frame-64"></div>
+                    <span class="gs-wellness-65">GS WELLNESS</span>
+                </div>
+                <!-- FIXED: Navigation links with proper href -->
+                <div class="d-flex flex-wrap align-items-center justify-content-center mb-4 mb-md-0">
+                    <a href="../Home Page/index.html" class="footer-nav me-3 me-md-4">Home</a>
+                    <a href="../About page/about.html" class="footer-nav me-3 me-md-4">About</a>
+                    <a href="../Team page/team.html" class="footer-nav me-3 me-md-4">Team</a>
+                    <a href="#" class="footer-nav me-3 me-md-4">Process</a>
+                    <a href="../Product page/product.html" class="footer-nav me-3 me-md-4">Product</a>
+                    <a href="../Blog page/blog.html" class="footer-nav me-3 me-md-4">Blog</a>
+                    <a href="../Contact page/contact.html" class="footer-nav">Contact</a>
+                </div>
+                <div class="d-flex align-items-center">
+                    <span class="go-to-top me-3">Go To Top</span>
+                    <!-- FIXED: Added id for JavaScript -->
+                    <button class="btn-top" id="goToTopBtn">
+                        <div class="arrow-small-up"></div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="footer-bottom">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+                    <div class="d-flex flex-column flex-md-row flex-wrap justify-content-center mb-4 mb-md-0">
+                        <div class="contact-item d-flex align-items-center me-md-3 mb-2 mb-md-0">
+                            <div class="contact-icon icon-email"></div>
+                            <span class="contact-text">ganiyatmustapha48@gmail.com</span>
+                        </div>
+                        <div class="contact-item d-flex align-items-center me-md-3 mb-2 mb-md-0">
+                            <div class="contact-icon icon-phone"></div>
+                            <span class="contact-text">+234 806 196 5586</span>
+                        </div>
+                        <div class="contact-item d-flex align-items-center">
+                            <div class="contact-icon icon-location"></div>
+                            <span class="contact-text">Somewhere in the World</span>
+                        </div>
+                    </div>
+                    <span class="copyright">© 2023 Gs Wellness. All rights reserved.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTopBtn">
+        <i class="bi bi-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // 1. Scroll to Top Button functionality
+            const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+            const goToTopBtn = document.getElementById('goToTopBtn');
+            
+            function showScrollButton() {
+                if (window.scrollY > 300) {
+                    scrollToTopBtn.classList.add('visible');
+                } else {
+                    scrollToTopBtn.classList.remove('visible');
+                }
+            }
+            
+            function scrollToTop() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            }
+            
+            window.addEventListener('scroll', showScrollButton);
+            scrollToTopBtn.addEventListener('click', scrollToTop);
+            if (goToTopBtn) {
+                goToTopBtn.addEventListener('click', scrollToTop);
+            }
+            
+            // 2. Highlight current page in navigation
+            const navLinks = document.querySelectorAll('.nav-link-custom');
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === '#' || 
+                    link.textContent.toLowerCase().includes('process')) {
+                    link.classList.add('home');
+                } else {
+                    link.classList.remove('home');
+                }
+            });
+            
+            // 3. Add hover effects
+            const allLinks = document.querySelectorAll('.nav-link-custom, .footer-nav');
+            allLinks.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-2px)';
+                });
+                
+                link.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+            
+            // 4. Button hover effects
+            const buttons = document.querySelectorAll('.btn-contact, .btn-book-now, .btn-top');
+            buttons.forEach(button => {
+                button.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-2px)';
+                });
+                
+                button.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+            
+            // 5. Book Now button functionality
+            const bookNowBtn = document.querySelector('.btn-book-now');
+            if (bookNowBtn) {
+                bookNowBtn.addEventListener('click', function() {
+                    window.location.href = '../Contact page/contact.html';
+                });
+            }
+            
+            // 6. Update copyright year
+            const copyrightElement = document.querySelector('.copyright');
+            if (copyrightElement) {
+                const currentYear = new Date().getFullYear();
+                copyrightElement.textContent = `© ${currentYear} Gs Wellness. All rights reserved.`;
+            }
+            
+            // 7. Add animation to process cards on scroll
+            const processCards = document.querySelectorAll('.process-card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationPlayState = 'running';
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+            
+            processCards.forEach(card => {
+                card.style.animationPlayState = 'paused';
+                observer.observe(card);
+            });
+            
+            // 8. Process step interaction
+            const processContents = document.querySelectorAll('.process-content');
+            processContents.forEach(content => {
+                content.addEventListener('click', function() {
+                    const title = this.querySelector('.process-title').textContent;
+                    alert(`Learn more about: ${title}\n\nThis feature can link to a detailed page explaining this step in depth.`);
+                });
+                
+                content.style.cursor = 'pointer';
+            });
+            
+            console.log('GS Wellness Process Page enhanced successfully!');
+        });
+    </script>
+</body>
+</html>

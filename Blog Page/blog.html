@@ -1,0 +1,1725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GS WELLNESS - Health & Wellness Blog</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&display=swap">
+    <style>
+        :root {
+            --primary-color: #1a3129;
+            --secondary-color: #caea7a;
+            --accent-color: #234237;
+            --light-bg: #f6fbe9;
+            --text-dark: #262626;
+            --text-light: #ffffff;
+            --border-color: #e4f4bc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f9fcf2;
+            font-family: 'Urbanist', sans-serif;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* Top Banner */
+        .top-banner {
+            background: var(--primary-color);
+            padding: 12px 0;
+            border-bottom: 2px solid var(--secondary-color);
+        }
+
+        .banner-container {
+            background: var(--accent-color);
+            border: 1px solid #2b5345;
+            border-radius: 6px;
+            padding: 10px 20px;
+            text-align: center;
+        }
+
+        .banner-text {
+            color: var(--text-light);
+            font-size: 16px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .banner-text i {
+            color: var(--secondary-color);
+        }
+
+        /* Navigation */
+        .navbar-custom {
+            background: var(--primary-color) !important;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--secondary-color);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            background: var(--secondary-color);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            font-weight: 700;
+            font-size: 20px;
+        }
+
+        .brand-name {
+            color: var(--text-light);
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .brand-name span {
+            color: var(--secondary-color);
+        }
+
+        .nav-link-custom {
+            color: var(--text-light) !important;
+            font-weight: 500;
+            font-size: 16px;
+            margin: 0 10px;
+            padding: 8px 16px !important;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link-custom:hover,
+        .nav-link-custom.active {
+            color: var(--primary-color) !important;
+            background: var(--secondary-color);
+        }
+
+        .btn-contact {
+            background: var(--secondary-color);
+            color: var(--primary-color) !important;
+            font-weight: 600;
+            padding: 10px 24px !important;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-contact:hover {
+            background: #b8d867;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(202, 234, 122, 0.3);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(26, 49, 41, 0.95), rgba(26, 49, 41, 0.9)), 
+                        url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 100px 20px;
+            text-align: center;
+            border-radius: 15px;
+            margin-top: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23caea7a' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .hero-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--secondary-color);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            color: var(--primary-color);
+            font-size: 36px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--secondary-color);
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            font-weight: 400;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Search Bar */
+        .search-section {
+            background: var(--light-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 30px;
+            margin: 40px 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .search-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .search-box {
+            position: relative;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 18px 60px 18px 20px;
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            font-size: 16px;
+            background: white;
+            transition: all 0.3s ease;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(202, 234, 122, 0.2);
+        }
+
+        .search-btn {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .search-btn:hover {
+            background: #b8d867;
+        }
+
+        /* Tabs Section */
+        .tabs-section {
+            background: var(--accent-color);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            position: sticky;
+            top: 80px;
+            z-index: 100;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .tabs-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .tab-item {
+            padding: 12px 24px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            font-size: 14px;
+            border: 2px solid transparent;
+        }
+
+        .tab-item:hover {
+            transform: translateY(-2px);
+        }
+
+        .tab-item.active {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            border-color: var(--secondary-color);
+        }
+
+        .tab-item:not(.active) {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text-light);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Blog Grid */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .blog-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            border: 1px solid var(--border-color);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--secondary-color);
+        }
+
+        .blog-image-container {
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .blog-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .blog-card:hover .blog-image {
+            transform: scale(1.05);
+        }
+
+        .blog-category-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .blog-read-time {
+            position: absolute;
+            bottom: 15px;
+            right: 15px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .blog-content {
+            padding: 25px;
+        }
+
+        .blog-meta {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .blog-meta-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .blog-meta-item i {
+            color: var(--secondary-color);
+        }
+
+        .blog-title {
+            font-size: 20px;
+            font-weight: 700;
+            line-height: 1.4;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .blog-title a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .blog-title a:hover {
+            color: var(--secondary-color);
+        }
+
+        .blog-excerpt {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .blog-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .blog-tag {
+            background: var(--light-bg);
+            color: #666;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .blog-tag:hover {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+        }
+
+        .btn-read-more {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            width: 100%;
+            justify-content: center;
+        }
+
+        .btn-read-more:hover {
+            background: #b8d867;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(202, 234, 122, 0.3);
+        }
+
+        /* Featured Posts */
+        .featured-section {
+            margin-bottom: 60px;
+        }
+
+        .featured-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .featured-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        .featured-slider {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .featured-slide {
+            height: 500px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .featured-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .featured-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+            color: white;
+            padding: 40px;
+        }
+
+        .featured-category {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .featured-slide-title {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .featured-slide-excerpt {
+            font-size: 16px;
+            opacity: 0.9;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .slider-controls {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            transform: translateY(-50%);
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+            z-index: 10;
+        }
+
+        .slider-btn {
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--primary-color);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .slider-btn:hover {
+            background: var(--secondary-color);
+            transform: scale(1.1);
+        }
+
+        .slider-dots {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+            z-index: 10;
+        }
+
+        .slider-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .slider-dot.active {
+            background: var(--secondary-color);
+            transform: scale(1.2);
+        }
+
+        /* Newsletter */
+        .newsletter-section {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            border-radius: 15px;
+            padding: 60px;
+            text-align: center;
+            color: white;
+            margin-bottom: 60px;
+        }
+
+        .newsletter-title {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--secondary-color);
+        }
+
+        .newsletter-text {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .newsletter-form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .newsletter-input {
+            width: 100%;
+            padding: 18px 20px;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .newsletter-input:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(202, 234, 122, 0.3);
+        }
+
+        .btn-newsletter {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            border: none;
+            padding: 18px 40px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .btn-newsletter:hover {
+            background: #b8d867;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(202, 234, 122, 0.4);
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 60px;
+        }
+
+        .page-item {
+            list-style: none;
+        }
+
+        .page-link {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--primary-color);
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .page-link:hover,
+        .page-link.active {
+            background: var(--secondary-color);
+            border-color: var(--secondary-color);
+            color: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            opacity: 0;
+            visibility: hidden;
+            z-index: 1000;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            border: none;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background: #b8d867;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Footer */
+        .footer-section {
+            background: var(--primary-color);
+            color: var(--text-light);
+            padding: 60px 0 20px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+
+        .footer-logo-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--secondary-color);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            font-weight: 700;
+            font-size: 20px;
+        }
+
+        .footer-logo-text {
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .footer-logo-text span {
+            color: var(--secondary-color);
+        }
+
+        .footer-title {
+            color: var(--secondary-color);
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary-color);
+            padding-left: 5px;
+        }
+
+        .footer-contact {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .contact-icon-small {
+            width: 40px;
+            height: 40px;
+            background: var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary-color);
+        }
+
+        .contact-details {
+            flex: 1;
+        }
+
+        .contact-label {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        .contact-value {
+            font-weight: 500;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--accent-color);
+            padding-top: 20px;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 36px;
+            }
+            
+            .hero-subtitle {
+                font-size: 18px;
+            }
+            
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .featured-slide {
+                height: 400px;
+            }
+            
+            .featured-slide-title {
+                font-size: 24px;
+            }
+            
+            .newsletter-section {
+                padding: 40px 20px;
+            }
+            
+            .tabs-section {
+                position: static;
+                overflow-x: auto;
+            }
+            
+            .tabs-container {
+                flex-wrap: nowrap;
+                justify-content: flex-start;
+                min-width: max-content;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-section {
+                padding: 60px 20px;
+            }
+            
+            .featured-slide {
+                height: 300px;
+            }
+            
+            .featured-content {
+                padding: 20px;
+            }
+            
+            .slider-btn {
+                width: 40px;
+                height: 40px;
+                font-size: 16px;
+            }
+        }
+
+        /* Animation for loading */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .blog-card {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+
+        /* Loading Spinner */
+        .loading-spinner {
+            display: none;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid var(--secondary-color);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* No Results Message */
+        .no-results {
+            display: none;
+            text-align: center;
+            padding: 60px 20px;
+            grid-column: 1 / -1;
+        }
+
+        .no-results i {
+            font-size: 60px;
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        .no-results h3 {
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .no-results p {
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <div class="container">
+            <div class="banner-container">
+                <div class="banner-text">
+                    <i class="fas fa-leaf"></i>
+                    Transform Your Health with GS Wellness - Latest Health Tips & Insights
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <div class="logo">
+                    <div class="logo-icon">GS</div>
+                    <div class="brand-name">GS <span>WELLNESS</span></div>
+                </div>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="color: white;">
+                    <i class="fas fa-bars"></i>
+                </span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="../Home Page/index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="../About page/about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="../Team page/team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="../Process page/process.html">Process</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom" href="../Product page/product.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom active" href="../Blog page/blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link-custom btn-contact" href="../Contact page/contact.html">
+                            <i class="fas fa-calendar-check me-1"></i>Contact Us
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-icon">
+                <i class="fas fa-blog"></i>
+            </div>
+            <h1 class="hero-title">Health & Wellness Blog</h1>
+            <p class="hero-subtitle">
+                Discover expert insights, practical tips, and the latest research on nutrition, fitness, 
+                and overall wellness. Your journey to better health starts here.
+            </p>
+        </section>
+
+        <!-- Search Bar -->
+        <section class="search-section">
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" class="search-input" id="searchInput" placeholder="Search articles by keyword, topic, or author...">
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabs Section -->
+        <section class="tabs-section">
+            <div class="tabs-container">
+                <button class="tab-item active" data-filter="all">
+                    <i class="fas fa-th-large me-2"></i>All Articles
+                </button>
+                <button class="tab-item" data-filter="nutrition">
+                    <i class="fas fa-apple-alt me-2"></i>Nutrition
+                </button>
+                <button class="tab-item" data-filter="fitness">
+                    <i class="fas fa-running me-2"></i>Fitness
+                </button>
+                <button class="tab-item" data-filter="wellness">
+                    <i class="fas fa-heartbeat me-2"></i>Wellness
+                </button>
+                <button class="tab-item" data-filter="weightloss">
+                    <i class="fas fa-weight me-2"></i>Weight Loss
+                </button>
+                <button class="tab-item" data-filter="mentalhealth">
+                    <i class="fas fa-brain me-2"></i>Mental Health
+                </button>
+                <button class="tab-item" data-filter="recipes">
+                    <i class="fas fa-utensils me-2"></i>Recipes
+                </button>
+                <button class="tab-item" data-filter="supplements">
+                    <i class="fas fa-capsules me-2"></i>Supplements
+                </button>
+            </div>
+        </section>
+
+        <!-- Featured Posts Slider -->
+        <section class="featured-section">
+            <h2 class="featured-title">Featured Articles</h2>
+            <div class="featured-slider" id="featuredSlider">
+                <div class="featured-slide" data-index="0">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" alt="Healthy Food">
+                    <div class="featured-content">
+                        <span class="featured-category">Nutrition</span>
+                        <h3 class="featured-slide-title">The Ultimate Guide to Balanced Nutrition</h3>
+                        <p class="featured-slide-excerpt">Discover the essential nutrients your body needs and how to incorporate them into your daily diet for optimal health.</p>
+                        <button class="btn-read-more" onclick="readArticle(1)">
+                            <i class="fas fa-book-open me-1"></i>Read Full Article
+                        </button>
+                    </div>
+                </div>
+                <div class="featured-slide" data-index="1" style="display: none;">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" alt="Fitness">
+                    <div class="featured-content">
+                        <span class="featured-category">Fitness</span>
+                        <h3 class="featured-slide-title">Effective Home Workouts for Busy People</h3>
+                        <p class="featured-slide-excerpt">Learn how to stay fit with minimal equipment and time. Perfect for busy professionals and parents.</p>
+                        <button class="btn-read-more" onclick="readArticle(2)">
+                            <i class="fas fa-book-open me-1"></i>Read Full Article
+                        </button>
+                    </div>
+                </div>
+                <div class="featured-slide" data-index="2" style="display: none;">
+                    <img src="https://images.unsplash.com/photo-1490818387583-1baba5e638af?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" alt="Mental Health">
+                    <div class="featured-content">
+                        <span class="featured-category">Mental Health</span>
+                        <h3 class="featured-slide-title">Mindfulness Techniques for Stress Reduction</h3>
+                        <p class="featured-slide-excerpt">Simple mindfulness practices you can incorporate into your daily routine to reduce stress and improve mental clarity.</p>
+                        <button class="btn-read-more" onclick="readArticle(3)">
+                            <i class="fas fa-book-open me-1"></i>Read Full Article
+                        </button>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn" id="prevSlide">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slider-btn" id="nextSlide">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="slider-dots">
+                    <button class="slider-dot active" data-index="0"></button>
+                    <button class="slider-dot" data-index="1"></button>
+                    <button class="slider-dot" data-index="2"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Grid -->
+        <div class="loading-spinner" id="loadingSpinner">
+            <div class="spinner"></div>
+            <p>Loading articles...</p>
+        </div>
+
+        <div class="no-results" id="noResults">
+            <i class="fas fa-search"></i>
+            <h3>No articles found</h3>
+            <p>Try adjusting your search or filter criteria</p>
+            <button class="btn-read-more" onclick="resetFilters()">
+                <i class="fas fa-undo me-1"></i>Show All Articles
+            </button>
+        </div>
+
+        <div class="blog-grid" id="blogGrid">
+            <!-- Blog articles will be loaded here by JavaScript -->
+        </div>
+
+        <!-- Newsletter -->
+        <section class="newsletter-section">
+            <h2 class="newsletter-title">Stay Updated with Health Tips</h2>
+            <p class="newsletter-text">Subscribe to our newsletter and receive weekly health tips, recipes, and exclusive content directly in your inbox.</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                <button type="submit" class="btn-newsletter">
+                    <i class="fas fa-paper-plane me-2"></i>Subscribe Now
+                </button>
+            </form>
+        </section>
+
+        <!-- Pagination -->
+        <nav>
+            <ul class="pagination">
+                <li class="page-item">
+                    <a class="page-link" href="#" data-page="1">1</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#" data-page="2">2</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#" data-page="3">3</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#" data-page="4">4</a>
+                </li>
+                <li class="page-item">
+                    <a class="page-link" href="#" data-page="5">5</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">GS</div>
+                        <div class="footer-logo-text">GS <span>WELLNESS</span></div>
+                    </div>
+                    <p style="opacity: 0.8; line-height: 1.8;">
+                        Transforming lives through personalized wellness and nutrition. 
+                        Your journey to optimal health starts here.
+                    </p>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../Home Page/index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="../About page/about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="../Team page/team.html"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+                        <li><a href="../Process page/process.html"><i class="fas fa-chevron-right"></i> Process</a></li>
+                        <li><a href="../Product page/product.html"><i class="fas fa-chevron-right"></i> Products</a></li>
+                        <li><a href="../Blog page/blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-5 mb-md-0">
+                    <h4 class="footer-title">Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="filterByCategory('nutrition')"><i class="fas fa-chevron-right"></i> Nutrition Tips</a></li>
+                        <li><a href="#" onclick="filterByCategory('fitness')"><i class="fas fa-chevron-right"></i> Fitness Guides</a></li>
+                        <li><a href="#" onclick="filterByCategory('weightloss')"><i class="fas fa-chevron-right"></i> Weight Loss</a></li>
+                        <li><a href="#" onclick="filterByCategory('mentalhealth')"><i class="fas fa-chevron-right"></i> Mental Health</a></li>
+                        <li><a href="#" onclick="filterByCategory('recipes')"><i class="fas fa-chevron-right"></i> Healthy Recipes</a></li>
+                        <li><a href="#" onclick="filterByCategory('supplements')"><i class="fas fa-chevron-right"></i> Supplements</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3">
+                    <h4 class="footer-title">Contact Info</h4>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <div class="contact-icon-small">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <div class="contact-label">Email</div>
+                                <div class="contact-value">mustaphaganiyat48@gmail.com</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon-small">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <div class="contact-label">Phone</div>
+                                <div class="contact-value">+234 806 196 5586</div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon-small">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <div class="contact-label">Location</div>
+                                <div class="contact-value">Global - Online Consultations</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 GS Wellness. All rights reserved. | Designed with <i class="fas fa-heart" style="color: #caea7a;"></i> for your wellness journey</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Sample Blog Data
+        const blogPosts = [
+            {
+                id: 1,
+                title: "10 Effective Strategies for Sustainable Weight Loss",
+                excerpt: "Discover proven strategies for long-term weight loss success. Learn how to create healthy habits, set achievable goals, and make sustainable lifestyle changes.",
+                category: "weightloss",
+                tags: ["weight loss", "health", "fitness"],
+                image: "https://images.unsplash.com/photo-1518611012118-696072aa579a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "5 min",
+                date: "Jan 15, 2024",
+                author: "Dr. Sarah Johnson"
+            },
+            {
+                id: 2,
+                title: "The Role of Portion Control in Weight Management",
+                excerpt: "Learn how portion control can help you manage your weight effectively. Find practical tips for controlling portion sizes and avoiding overeating.",
+                category: "weightloss",
+                tags: ["nutrition", "portion control", "diet"],
+                image: "https://images.unsplash.com/photo-1490818387583-1baba5e638af?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "4 min",
+                date: "Jan 12, 2024",
+                author: "Mike Chen"
+            },
+            {
+                id: 3,
+                title: "Understanding Emotional Eating and How to Overcome It",
+                excerpt: "Explore the connection between emotions and eating habits. Get valuable insights on how to identify emotional triggers and develop healthier coping mechanisms.",
+                category: "mentalhealth",
+                tags: ["mental health", "emotional eating", "mindfulness"],
+                image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "6 min",
+                date: "Jan 10, 2024",
+                author: "Dr. Lisa Wang"
+            },
+            {
+                id: 4,
+                title: "How to Stay Motivated on Your Weight Loss Journey",
+                excerpt: "Find effective strategies to stay motivated and overcome obstacles during your weight loss journey. Get tips on setting realistic goals and celebrating achievements.",
+                category: "weightloss",
+                tags: ["motivation", "fitness", "goals"],
+                image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "5 min",
+                date: "Jan 8, 2024",
+                author: "Coach James Wilson"
+            },
+            {
+                id: 5,
+                title: "The Benefits of a Plant-Based Diet for Overall Health",
+                excerpt: "Explore the advantages of adopting a plant-based diet. Learn about the potential health benefits, nutrient-rich plant-based foods, and tips for transitioning.",
+                category: "nutrition",
+                tags: ["plant-based", "vegan", "healthy eating"],
+                image: "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "7 min",
+                date: "Jan 5, 2024",
+                author: "Nutritionist Maria Garcia"
+            },
+            {
+                id: 6,
+                title: "Understanding Macronutrients: Carbs, Proteins, and Fats",
+                excerpt: "Get a comprehensive overview of macronutrients and their role in a balanced diet. Discover the best sources of each macronutrient for optimal health.",
+                category: "nutrition",
+                tags: ["macronutrients", "nutrition basics", "diet"],
+                image: "https://images.unsplash.com/photo-1498837167922-ddd27525d352?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "8 min",
+                date: "Jan 3, 2024",
+                author: "Dr. Robert Kim"
+            },
+            {
+                id: 7,
+                title: "Cardio vs. Strength Training for Weight Loss",
+                excerpt: "Explore the benefits of both cardio and strength training exercises for weight loss. Find out how to combine them effectively to maximize your results.",
+                category: "fitness",
+                tags: ["cardio", "strength training", "workout"],
+                image: "https://images.unsplash.com/photo-1534367507877-0edd93bd013b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "6 min",
+                date: "Dec 28, 2023",
+                author: "Fitness Expert Tom Harris"
+            },
+            {
+                id: 8,
+                title: "Building a Home Workout Routine: Best Practices",
+                excerpt: "Discover how to create an effective workout routine at home. Learn about equipment options, exercise techniques, and ways to stay motivated.",
+                category: "fitness",
+                tags: ["home workout", "fitness", "exercise"],
+                image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "5 min",
+                date: "Dec 25, 2023",
+                author: "Personal Trainer Anna Lee"
+            },
+            {
+                id: 9,
+                title: "Developing Positive Body Image and Self-Confidence",
+                excerpt: "Explore techniques for cultivating a positive body image and improving self-confidence. Learn how to embrace your body and appreciate your unique qualities.",
+                category: "mentalhealth",
+                tags: ["body image", "self-confidence", "mental health"],
+                image: "https://images.unsplash.com/photo-1497316730673-2274a0ec6bd0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "7 min",
+                date: "Dec 22, 2023",
+                author: "Therapist Sarah Miller"
+            },
+            {
+                id: 10,
+                title: "Healthy Lunch Ideas for Busy Lifestyles",
+                excerpt: "Discover a variety of tasty and nutritious lunch options that are perfect for those with busy schedules. These recipes are quick to make and packed with essential nutrients.",
+                category: "recipes",
+                tags: ["recipes", "meal prep", "healthy eating"],
+                image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "4 min",
+                date: "Dec 20, 2023",
+                author: "Chef David Park"
+            },
+            {
+                id: 11,
+                title: "Essential Supplements for Optimal Health",
+                excerpt: "Learn about the most important supplements for maintaining optimal health. Understand which ones you need based on your lifestyle and dietary requirements.",
+                category: "supplements",
+                tags: ["supplements", "vitamins", "health"],
+                image: "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "8 min",
+                date: "Dec 18, 2023",
+                author: "Dr. Emily Chen"
+            },
+            {
+                id: 12,
+                title: "Mindfulness Techniques for Stress Reduction",
+                excerpt: "Simple mindfulness practices you can incorporate into your daily routine to reduce stress and improve mental clarity. Perfect for busy professionals.",
+                category: "wellness",
+                tags: ["mindfulness", "stress relief", "wellness"],
+                image: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                readTime: "6 min",
+                date: "Dec 15, 2023",
+                author: "Mindfulness Coach Rachel Green"
+            }
+        ];
+
+        // DOM Elements
+        const blogGrid = document.getElementById('blogGrid');
+        const tabItems = document.querySelectorAll('.tab-item');
+        const searchInput = document.getElementById('searchInput');
+        const searchBtn = document.getElementById('searchBtn');
+        const loadingSpinner = document.getElementById('loadingSpinner');
+        const noResults = document.getElementById('noResults');
+        const backToTopBtn = document.getElementById('backToTop');
+        const newsletterForm = document.getElementById('newsletterForm');
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeBlogGrid();
+            setupEventListeners();
+            initializeFeaturedSlider();
+            setupScrollToTop();
+        });
+
+        // Initialize Blog Grid
+        function initializeBlogGrid() {
+            renderBlogPosts(blogPosts);
+        }
+
+        // Render Blog Posts
+        function renderBlogPosts(posts) {
+            blogGrid.innerHTML = '';
+            
+            if (posts.length === 0) {
+                noResults.style.display = 'block';
+                return;
+            }
+            
+            noResults.style.display = 'none';
+            
+            posts.forEach(post => {
+                const blogCard = createBlogCard(post);
+                blogGrid.appendChild(blogCard);
+            });
+        }
+
+        // Create Blog Card
+        function createBlogCard(post) {
+            const card = document.createElement('div');
+            card.className = 'blog-card';
+            card.dataset.category = post.category;
+            card.dataset.id = post.id;
+            
+            card.innerHTML = `
+                <div class="blog-image-container">
+                    <img src="${post.image}" alt="${post.title}" class="blog-image" onerror="this.src='https://images.unsplash.com/photo-1490818387583-1baba5e638af?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'">
+                    <div class="blog-category-badge">${getCategoryName(post.category)}</div>
+                    <div class="blog-read-time">
+                        <i class="far fa-clock"></i>
+                        ${post.readTime} read
+                    </div>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <div class="blog-meta-item">
+                            <i class="far fa-calendar"></i>
+                            ${post.date}
+                        </div>
+                        <div class="blog-meta-item">
+                            <i class="far fa-user"></i>
+                            ${post.author}
+                        </div>
+                    </div>
+                    <h3 class="blog-title">
+                        <a href="#" onclick="readArticle(${post.id})">${post.title}</a>
+                    </h3>
+                    <p class="blog-excerpt">${post.excerpt}</p>
+                    <div class="blog-tags">
+                        ${post.tags.map(tag => `<span class="blog-tag" onclick="searchByTag('${tag}')">${tag}</span>`).join('')}
+                    </div>
+                    <button class="btn-read-more" onclick="readArticle(${post.id})">
+                        <i class="fas fa-book-open me-1"></i>Read Article
+                    </button>
+                </div>
+            `;
+            
+            return card;
+        }
+
+        // Get Category Name
+        function getCategoryName(category) {
+            const categoryMap = {
+                'weightloss': 'Weight Loss',
+                'nutrition': 'Nutrition',
+                'fitness': 'Fitness',
+                'mentalhealth': 'Mental Health',
+                'recipes': 'Recipes',
+                'supplements': 'Supplements',
+                'wellness': 'Wellness'
+            };
+            return categoryMap[category] || category;
+        }
+
+        // Setup Event Listeners
+        function setupEventListeners() {
+            // Tab filtering
+            tabItems.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const filter = this.dataset.filter;
+                    filterBlogs(filter);
+                    setActiveTab(this);
+                });
+            });
+
+            // Search functionality
+            searchBtn.addEventListener('click', performSearch);
+            searchInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    performSearch();
+                }
+            });
+
+            // Newsletter subscription
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = this.querySelector('input').value;
+                subscribeNewsletter(email);
+            });
+
+            // Page navigation
+            document.querySelectorAll('.page-link').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const page = this.dataset.page;
+                    navigateToPage(page);
+                });
+            });
+        }
+
+        // Filter Blogs
+        function filterBlogs(filter) {
+            showLoading();
+            
+            setTimeout(() => {
+                let filteredPosts;
+                if (filter === 'all') {
+                    filteredPosts = blogPosts;
+                } else {
+                    filteredPosts = blogPosts.filter(post => post.category === filter);
+                }
+                
+                renderBlogPosts(filteredPosts);
+                hideLoading();
+                
+                // Scroll to blog grid
+                blogGrid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 500);
+        }
+
+        // Search by Tag
+        function searchByTag(tag) {
+            searchInput.value = tag;
+            performSearch();
+        }
+
+        // Filter by Category from Footer
+        function filterByCategory(category) {
+            const tab = document.querySelector(`.tab-item[data-filter="${category}"]`);
+            if (tab) {
+                filterBlogs(category);
+                setActiveTab(tab);
+            }
+        }
+
+        // Perform Search
+        function performSearch() {
+            const query = searchInput.value.toLowerCase().trim();
+            
+            if (!query) {
+                filterBlogs('all');
+                setActiveTab(document.querySelector('.tab-item[data-filter="all"]'));
+                return;
+            }
+            
+            showLoading();
+            
+            setTimeout(() => {
+                const filteredPosts = blogPosts.filter(post => 
+                    post.title.toLowerCase().includes(query) ||
+                    post.excerpt.toLowerCase().includes(query) ||
+                    post.tags.some(tag => tag.toLowerCase().includes(query)) ||
+                    post.author.toLowerCase().includes(query)
+                );
+                
+                renderBlogPosts(filteredPosts);
+                hideLoading();
+                
+                // Update tabs to show "all" active
+                setActiveTab(document.querySelector('.tab-item[data-filter="all"]'));
+            }, 500);
+        }
+
+        // Set Active Tab
+        function setActiveTab(activeTab) {
+            tabItems.forEach(tab => {
+                tab.classList.remove('active');
+            });
+            activeTab.classList.add('active');
+        }
+
+        // Show Loading
+        function showLoading() {
+            loadingSpinner.style.display = 'block';
+            blogGrid.style.opacity = '0.5';
+        }
+
+        // Hide Loading
+        function hideLoading() {
+            loadingSpinner.style.display = 'none';
+            blogGrid.style.opacity = '1';
+        }
+
+        // Reset Filters
+        function resetFilters() {
+            searchInput.value = '';
+            filterBlogs('all');
+            setActiveTab(document.querySelector('.tab-item[data-filter="all"]'));
+        }
+
+        // Read Article
+        function readArticle(id) {
+            // In a real application, this would redirect to the article page
+            // For now, we'll show an alert
+            const post = blogPosts.find(p => p.id === id);
+            if (post) {
+                alert(`Opening article: "${post.title}"\n\nIn a real application, this would open the full article page.`);
+            }
+        }
+
+        // Initialize Featured Slider
+        function initializeFeaturedSlider() {
+            const slides = document.querySelectorAll('.featured-slide');
+            const dots = document.querySelectorAll('.slider-dot');
+            const prevBtn = document.getElementById('prevSlide');
+            const nextBtn = document.getElementById('nextSlide');
+            
+            let currentSlide = 0;
+            const totalSlides = slides.length;
+            
+            // Show initial slide
+            showSlide(currentSlide);
+            
+            // Next button
+            nextBtn.addEventListener('click', () => {
+                currentSlide = (currentSlide + 1) % totalSlides;
+                showSlide(currentSlide);
+            });
+            
+            // Previous button
+            prevBtn.addEventListener('click', () => {
+                currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+                showSlide(currentSlide);
+            });
+            
+            // Dot navigation
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    currentSlide = index;
+                    showSlide(currentSlide);
+                });
+            });
+            
+            // Auto slide every 5 seconds
+            setInterval(() => {
+                currentSlide = (currentSlide + 1) % totalSlides;
+                showSlide(currentSlide);
+            }, 5000);
+            
+            function showSlide(index) {
+                // Hide all slides
+                slides.forEach(slide => {
+                    slide.style.display = 'none';
+                });
+                
+                // Show current slide
+                slides[index].style.display = 'block';
+                
+                // Update dots
+                dots.forEach(dot => {
+                    dot.classList.remove('active');
+                });
+                dots[index].classList.add('active');
+            }
+        }
+
+        // Newsletter Subscription
+        function subscribeNewsletter(email) {
+            // In a real application, this would send data to a server
+            alert(`Thank you for subscribing with: ${email}\nYou'll receive our weekly health tips and updates!`);
+            newsletterForm.reset();
+        }
+
+        // Setup Scroll to Top
+        function setupScrollToTop() {
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 300) {
+                    backToTopBtn.classList.add('visible');
+                } else {
+                    backToTopBtn.classList.remove('visible');
+                }
+            });
+
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        // Page Navigation
+        function navigateToPage(page) {
+            // In a real application, this would load posts for the selected page
+            document.querySelectorAll('.page-link').forEach(link => {
+                link.classList.remove('active');
+            });
+            document.querySelector(`.page-link[data-page="${page}"]`).classList.add('active');
+            
+            alert(`Loading page ${page}...\nIn a real application, this would load more articles.`);
+        }
+    </script>
+</body>
+</html>
